@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Om Tambe | AI &amp; Backend Software Developer</title>
+    <title>Om Tambe | Software &amp; Backend Developer</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Portfolio of Om Tambe — Software &amp; Backend Developer at IIIT Allahabad. Codeforces Expert, Flipkart GRiD 8.0 Semi-Finalist, Hero Campus Challenge Season 10 Top 5 National Finalist.">
     
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
@@ -45,7 +46,6 @@
 
 
 .skill-mf .progress {
-  /* background-color: #cde1f8; */
   margin: .5rem 0 1.2rem 0;
   border-radius: 0;
   height: .7rem;
@@ -57,56 +57,57 @@
 }
 
 
-/* Animation styles */
+/* Typing animation */
 #typing-animation {
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  line-height: 1.4;
   font-size: 30px;
   font-weight: bold;
   color: rgb(255, 255, 255);
-  overflow: hidden;
   white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
+  vertical-align: middle;
 }
 
-#typing-animation:before {
+#typing-animation::after {
   content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
+  display: inline-block;
+  width: 3px;
+  height: 0.9em;
+  margin-left: 4px;
+  background-color: #ffbd39;
+  animation: typing-cursor 0.75s step-end infinite;
 }
 
 @keyframes typing-cursor {
-  from {
-    width: 5px;
+  0%, 100% {
+    opacity: 1;
   }
-  to {
-    width: 0;
+  50% {
+    opacity: 0;
   }
 }
 
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
-.zoom-effect:hover {
-  transform: scale(1.1);
+/* Resume cards equal height layout */
+.resume-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-wrap ul {
+  padding-left: 1.15rem;
+}
+
+.resume-wrap ul li {
+  margin-bottom: 0.45rem;
 }
 
 /* Coding profiles panel */
@@ -275,7 +276,8 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: 0.6rem;
-	margin-top: 0.85rem;
+	margin-top: auto;
+	padding-top: 0.85rem;
 }
 
 .resume-inline-links a {
@@ -329,8 +331,8 @@
 	position: relative;
 	flex: 0 0 calc((100% - 3rem) / 3);
 	min-width: 280px;
-	min-height: 520px;
-	height: 520px;
+	min-height: 540px;
+	height: 540px;
 	scroll-snap-align: start;
 	perspective: 1200px;
 }
@@ -381,14 +383,6 @@
 	background: rgba(0, 0, 0, 0.35);
 }
 
-.project-card-image {
-	position: relative;
-	display: block;
-	width: 100%;
-	height: 100%;
-	z-index: 1;
-}
-
 .project-card-number {
 	position: absolute;
 	top: 1rem;
@@ -423,6 +417,7 @@
 	position: relative;
 	z-index: 1;
 	border: 0;
+	padding: 0;
 	background: transparent;
 	color: rgba(255, 255, 255, 0.75);
 	cursor: pointer;
@@ -446,11 +441,40 @@
 	overflow-y: auto;
 }
 
+.project-card-back-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+	margin-bottom: 0.45rem;
+}
+
+.project-card-back-header .project-card-tag {
+	margin-bottom: 0;
+}
+
+.project-card-unflip {
+	border: 0;
+	padding: 0.15rem 0.45rem;
+	border-radius: 4px;
+	background: rgba(255, 255, 255, 0.08);
+	color: rgba(255, 255, 255, 0.7);
+	font-size: 0.72rem;
+	line-height: 1.2;
+	cursor: pointer;
+}
+
+.project-card-unflip:hover,
+.project-card-unflip:focus {
+	color: #ffbd39;
+	outline: none;
+}
+
 .project-card-bullets {
 	margin: 0 0 0.75rem;
 	padding-left: 1.1rem;
 	color: rgba(255, 255, 255, 0.78);
-	font-size: 0.8rem;
+	font-size: 0.79rem;
 	line-height: 1.5;
 }
 
@@ -585,7 +609,7 @@
 	.project-card {
 		flex-basis: 86vw;
 		min-height: 0;
-		height: 500px;
+		height: 520px;
 	}
 
 	.project-rail-controls {
@@ -610,7 +634,6 @@
 	.ftco-navbar-light .navbar-brand {
 		color: #fff !important;
 	}
-	/* Remove transparency from any inner container background */
 	.ftco-navbar-light .container { background: transparent !important; }
 </style>
 
@@ -665,60 +688,29 @@
 	    </div>
 	  </nav>
 	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
+		  <div class="home-slider owl-carousel">
+	       <div class="slider-item">
 	      	<div class="overlay"></div>
 	         <div class="container">
 	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<!-- ********** -->
-				<div class="one-third order-md-last img" style="background-image: url(images/bg_1.png); height: 100%; ;object-fit: contain; padding-top: 500px;">
-				<!-- <div class="one-third order-md-last img" style="background-image: url(images/bg_1.png); height: 80vh; background-size: cover; background-position: center; object-fit: cover; "> -->
-	          	
+				<div class="one-third order-md-last img" style="background-image: url(images/bg_1.png); height: 100%; object-fit: contain; padding-top: 500px;">
 					<div class="overlay"></div>
 	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
 		          	<div class="text">
 		          		<span class="subheading">Hello!</span>
 			            <h1 class="mb-4 mt-3">I'm <span>Om Tambe</span></h1>
 
 						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'AI & Backend Dev',
-						'LLM Pipeline Builder',
-						'Codeforces Expert',
-						'System Architect'
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 160);
-						}
-
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 160 + 800);
-						}
-
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
+						<span id="typing-animation" aria-live="polite"></span>
 
 						<br>
 						<br>
-			            <h2>AI &amp; Backend Software Developer</h2>
-							<p><a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">My works</a></p>
+			            <h2>Software &amp; Backend Developer</h2>
+						<div class="hero-actions">
+							<a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">My Works</a>
+							<a href="#project-section" class="btn btn-white btn-outline-white py-3 px-4">Projects</a>
+						</div>
 		            </div>
 		          </div>
 	        	</div>
@@ -745,7 +737,7 @@
 								<div class="col-sm-6 col-md-7">
 								  <div class="about-info">
 									<p><span class="title-s">Name: </span> <span>Om Tambe</span></p>
-									<p><span class="title-s">Job Role: </span> <span>AI &amp; Backend Software Developer</span></p>
+									<p><span class="title-s">Job Role: </span> <span>Software &amp; Backend Developer</span></p>
 									<p><span class="title-s">Address: </span> <span>Prayagraj, UP, India</span></p>
 								  </div>
 								</div>
@@ -758,24 +750,24 @@
 									<div class="progress-bar" role="progressbar" style="width: 92%;" aria-valuenow="92" aria-valuemin="0"
 										aria-valuemax="100"></div>
 								</div>
-								<span>• Node.js, Express.js &amp; REST APIs</span> <span class="pull-right">90%</span>
+								<span>• Backend Systems (Node.js, Express.js, REST APIs)</span> <span class="pull-right">90%</span>
 								<div class="progress">
 									<div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
 										aria-valuemax="100"></div>
 								</div>
-								<span>• AI &amp; LLMs (Gemini, Zod, RAG)</span> <span class="pull-right">85%</span>
+								<span>• Databases &amp; Caching (MongoDB, PostgreSQL, MySQL, Redis)</span> <span class="pull-right">88%</span>
+								<div class="progress">
+									<div class="progress-bar" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0"
+										aria-valuemax="100"></div>
+								</div>
+								<span>• Real-Time &amp; Frontend (Socket.io, React.js, Redux)</span> <span class="pull-right">85%</span>
 								<div class="progress">
 									<div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
 										aria-valuemax="100"></div>
 								</div>
-								<span>• Databases &amp; Vector Stores</span> <span class="pull-right">85%</span>
+								<span>• Cloud, DevOps &amp; GenAI (Docker, AWS, Google Gemini)</span> <span class="pull-right">82%</span>
 								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-								<span>• React.js, Socket.io &amp; Cloud (Docker, AWS)</span> <span class="pull-right">80%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0"
+									<div class="progress-bar" role="progressbar" style="width: 82%;" aria-valuenow="82" aria-valuemin="0"
 										aria-valuemax="100"></div>
 								</div>
 							</div>
@@ -790,15 +782,15 @@
 							<h1 class="big">About</h1>
 							<h2 class="mb-4">About Me</h2>
 							
-							<p>AI &amp; Backend Software Developer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad (2023–2027). Experienced in engineering deterministic Google Gemini LLM pipelines with Zod schema validation, real-time Socket.io &amp; MERN backends, and optimizing database and API performance in open source. Solved 1100+ algorithmic problems and attained Codeforces Expert, LeetCode 1773, and CodeChef 1849.</p>
+							<p>Software &amp; Backend Developer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad (2023–2027). Experienced in architecting scalable REST APIs, real-time Socket.io &amp; MERN backends, deterministic Google Gemini (GenAI) pipelines, and optimizing database query performance in open source. Solved 1100+ algorithmic problems (Codeforces Expert, LeetCode 1773, CodeChef 1849), Flipkart GRiD 8.0 Semi-Finalist, and Hero Campus Challenge Season 10 Top 5 National Finalist.</p>
 							<ul class="about-info mt-4 px-md-0 px-2">
-								<li class="d-flex"><span>Profile:</span> <span>AI &amp; Backend Software Developer</span></li>
-								<li class="d-flex"><span>Domain:</span> <span>LLM Pipelines, Backend Systems, Real-Time Web</span></li>
-								<li class="d-flex"><span>Education:</span> <span>B.Tech in ECE, IIIT Allahabad (Aug 2023 – May 2027)</span></li>
-								<li class="d-flex"><span>Languages:</span> <span>Python, C++, C, Java, JavaScript (ES6+), SQL</span></li>
-								<li class="d-flex"><span>AI &amp; LLMs:</span> <span>Google Gemini API, Prompt Engineering, Zod, RAG, FAISS, ChromaDB</span></li>
-								<li class="d-flex"><span>Backend &amp; Web:</span> <span>Node.js, Express.js, REST APIs, Socket.io, React.js, Redux Toolkit</span></li>
-								<li class="d-flex"><span>Data &amp; Cloud:</span> <span>PostgreSQL (pgvector), MongoDB, Redis, MySQL, Docker, AWS (EC2, S3)</span></li>
+								<li class="d-flex"><span>Profile:</span> <span>Software &amp; Backend Developer</span></li>
+								<li class="d-flex"><span>Domain:</span> <span>Backend Systems, Distributed APIs, Real-Time Web &amp; GenAI</span></li>
+								<li class="d-flex"><span>Education:</span> <span>B.Tech in ECE, IIIT Allahabad (Aug 2023 – May 2027 · CGPA: 7.86)</span></li>
+								<li class="d-flex"><span>Languages:</span> <span>C, C++, Java, JavaScript (ES6+), Python</span></li>
+								<li class="d-flex"><span>Frameworks:</span> <span>React.js, Redux Toolkit, Node.js, Express.js, Socket.io</span></li>
+								<li class="d-flex"><span>Databases:</span> <span>MongoDB, PostgreSQL, MySQL, Redis</span></li>
+								<li class="d-flex"><span>Cloud &amp; Tools:</span> <span>AWS (EC2, S3), Docker, Firebase, Git/GitHub, Google Gemini (GenAI)</span></li>
 								<li class="d-flex"><span>Spoken:</span> <span>English, Hindi, Marathi</span></li>
 							</ul>
 						</div>
@@ -867,7 +859,7 @@
 									<span class="coding-profile-badge">Omtambe99</span>
 								</div>
 								<div class="coding-profile-handle">github.com/Omtambe99</div>
-								<p class="coding-profile-meta">AI/LLM pipelines, real-time MERN systems &amp; OpenCode open-source work.</p>
+								<p class="coding-profile-meta">Backend systems, real-time MERN apps, GenAI pipelines &amp; OpenCode open-source work.</p>
 								<span class="coding-profile-cta">View Repositories &rarr;</span>
 							</a>
 						</div>
@@ -886,9 +878,9 @@
           <div class="col-md-10 heading-section text-center ftco-animate">
           	<h1 class="big big-2">Resume</h1>
             <h2 class="mb-4">Resume</h2>
-            <p>AI &amp; Backend Software Developer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad. Experienced in engineering deterministic Google Gemini LLM pipelines with Zod validation, building real-time Socket.io &amp; MERN backends, and optimizing database and API latency. Solved 1100+ algorithmic problems (Codeforces Expert, CodeChef 1849, LeetCode 1773).</p>
+            <p>Software &amp; Backend Developer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad. Experienced in building real-time Socket.io &amp; MERN backends, deterministic Google Gemini (GenAI) pipelines, and optimizing database and API latency. Solved 1100+ algorithmic problems (Codeforces Expert, CodeChef 1849, LeetCode 1773), Flipkart GRiD 8.0 Semi-Finalist, and Hero Campus Challenge Top 5 National Finalist.</p>
         		<p class="text-center">
-				<a href="https://drive.google.com/file/d/1f0fYCy3OOefrqui07FlCpM-ECaHsbpAH/view?usp=drive_link" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">View Resume</a></p>  
+				<a href="https://drive.google.com/file/d/1MkbIgoCukuht-tEv_Qv1UAgsaDsVD7gu/view?usp=drive_link" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">View Resume</a></p>  
 		</div>
         </div>
 
@@ -905,8 +897,8 @@
 					<h2>Open Source Contributor</h2>
 					<span class="position">OpenCode, IIIT Allahabad</span>
 					<ul class="mt-4">
+						<li>Resolved <strong>N+1 database querying bottlenecks</strong> by employing eager loading, decreasing redundant database round-trips and improving overall endpoint latency by <strong>40%</strong>.</li>
 						<li>Implemented <strong>offset-based API pagination</strong> for data-intensive <strong>RESTful endpoints</strong>, reducing JSON payload size by up to <strong>85%</strong> and significantly lowering server memory consumption.</li>
-						<li>Resolved <strong>N+1 database querying</strong> bottlenecks utilizing eager loading, decreasing redundant database round-trips and improving overall endpoint latency by <strong>40%</strong>.</li>
 					</ul>
 				</div>
 			</div>
@@ -916,7 +908,7 @@
 		<br>
 
 		<div class="row">
-			<h1 class="big-4">Achievements</h1>
+			<h1 class="big-4">Achievements &amp; Certifications</h1>
 			<div class="underline"></div>
 		</div>
 		<br>
@@ -926,7 +918,7 @@
 				<div class="resume-wrap ftco-animate">
 					<span class="date">1100+ Problems</span>
 					<h2>Competitive Programming &amp; DSA</h2>
-					<span class="position">Codeforces Expert &middot; CodeChef 1849 &middot; LeetCode 1773</span>
+					<span class="position">Codeforces Expert &middot; LeetCode 1773 &middot; CodeChef 1849</span>
 					<ul class="mt-4">
 						<li>Solved <strong>1100+ algorithmic problems</strong> across competitive programming platforms.</li>
 						<li>Attained <strong>Codeforces Expert</strong>, <strong>LeetCode 1773</strong>, and <strong>CodeChef 1849</strong> (Peak Contest Global Ranks: <strong>177 &amp; 226</strong>).</li>
@@ -941,11 +933,34 @@
 
 			<div class="col-md-6 d-flex">
 				<div class="resume-wrap ftco-animate">
+					<span class="date">Sep 2026</span>
+					<h2>Flipkart GRiD 8.0 Semi-Finalist</h2>
+					<span class="position">Flipkart Flagship Engineering Challenge</span>
+					<ul class="mt-4">
+						<li>Qualified as a <strong>Semi-Finalist</strong> among worldwide participants in <strong>Flipkart's flagship engineering challenge</strong>, demonstrating strong algorithmic problem-solving and system engineering skills.</li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="col-md-6 d-flex">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">Top 5 National Finalist</span>
+					<h2>Hero Campus Challenge Season 10</h2>
+					<span class="position">Top 0.002% of 250,000+ Participants</span>
+					<ul class="mt-4">
+						<li>Ranked in the <strong>top 0.002%</strong> among <strong>250,000+ participants</strong> nationwide.</li>
+						<li>Engineered a hybrid <strong>Machine Learning (ML)</strong> pipeline to automate insurance claim estimations for <strong>Hero MotoCorp</strong>, employing pixel-level damage segmentation and <strong>Monte Carlo (MC) Dropout</strong> for uncertainty scoring.</li>
+					</ul>
+				</div>
+			</div>
+
+			<div class="col-md-6 d-flex">
+				<div class="resume-wrap ftco-animate">
 					<span class="date">2023</span>
-					<h2>Analytical Aptitude</h2>
+					<h2>Analytical &amp; Quantitative Aptitude</h2>
 					<span class="position">Joint Entrance Examination (JEE) Main 2023</span>
 					<ul class="mt-4">
-						<li>Ranked in the <strong>top 0.6%</strong> among <strong>1.5M+ candidates</strong> nationwide in the Joint Entrance Examination (JEE) Main 2023.</li>
+						<li>Secured a rank in the <strong>top 0.6%</strong> among <strong>1.5 Million+ candidates</strong> nationwide in the Joint Entrance Examination (JEE) Main 2023.</li>
 					</ul>
 				</div>
 			</div>
@@ -962,64 +977,54 @@
 
 		<div class="skills-grid ftco-animate">
 			<div class="skill-category-card skill-category-card--wide">
-				<h3>AI &amp; LLMs</h3>
+				<h3>Frameworks &amp; Libraries</h3>
 				<div class="skill-tags">
-					<span class="skill-tag">Google Gemini API</span>
-					<span class="skill-tag">Prompt Engineering</span>
-					<span class="skill-tag">Structured Outputs (Zod)</span>
-					<span class="skill-tag">RAG Pipelines</span>
-					<span class="skill-tag">Embeddings</span>
-					<span class="skill-tag">Semantic Search</span>
-					<span class="skill-tag">Tool Use / Function Calling</span>
-					<span class="skill-tag">LLM Evaluation</span>
+					<span class="skill-tag">React.js</span>
+					<span class="skill-tag">Redux Toolkit</span>
+					<span class="skill-tag">Node.js</span>
+					<span class="skill-tag">Express.js</span>
+					<span class="skill-tag">Socket.io</span>
 				</div>
 			</div>
 
 			<div class="skill-category-card">
 				<h3>Languages</h3>
 				<div class="skill-tags">
-					<span class="skill-tag">Python</span>
-					<span class="skill-tag">C++</span>
 					<span class="skill-tag">C</span>
+					<span class="skill-tag">C++</span>
 					<span class="skill-tag">Java</span>
 					<span class="skill-tag">JavaScript (ES6+)</span>
-					<span class="skill-tag">SQL</span>
+					<span class="skill-tag">Python</span>
 				</div>
 			</div>
 
 			<div class="skill-category-card">
-				<h3>Backend &amp; Web</h3>
+				<h3>Databases</h3>
 				<div class="skill-tags">
-					<span class="skill-tag">Node.js</span>
-					<span class="skill-tag">Express.js</span>
-					<span class="skill-tag">REST APIs</span>
-					<span class="skill-tag">Socket.io</span>
-					<span class="skill-tag">React.js</span>
-					<span class="skill-tag">Redux Toolkit</span>
-				</div>
-			</div>
-
-			<div class="skill-category-card">
-				<h3>Databases &amp; Vector Stores</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">PostgreSQL (pgvector)</span>
-					<span class="skill-tag">MySQL</span>
 					<span class="skill-tag">MongoDB</span>
+					<span class="skill-tag">PostgreSQL</span>
+					<span class="skill-tag">MySQL</span>
 					<span class="skill-tag">Redis</span>
-					<span class="skill-tag">ChromaDB</span>
-					<span class="skill-tag">FAISS</span>
 				</div>
 			</div>
 
 			<div class="skill-category-card">
-				<h3>Cloud, DevOps &amp; Tools</h3>
+				<h3>Cloud &amp; DevOps</h3>
 				<div class="skill-tags">
-					<span class="skill-tag">Docker</span>
 					<span class="skill-tag">AWS (EC2, S3)</span>
+					<span class="skill-tag">Docker</span>
 					<span class="skill-tag">Firebase</span>
+				</div>
+			</div>
+
+			<div class="skill-category-card">
+				<h3>Developer Tools</h3>
+				<div class="skill-tags">
 					<span class="skill-tag">Git / GitHub</span>
 					<span class="skill-tag">Postman</span>
 					<span class="skill-tag">Linux</span>
+					<span class="skill-tag">REST APIs</span>
+					<span class="skill-tag">Google Gemini (GenAI)</span>
 				</div>
 			</div>
 		</div>
@@ -1037,10 +1042,10 @@
 			<div class="col-md-6 d-flex">
 				<div class="resume-wrap ftco-animate">
 					<span class="date">IIIT Allahabad</span>
-					<h2>Volleyball Team Captain</h2>
-					<span class="position">Institute Sports Leadership</span>
+					<h2>Executive Member, GeekHaven CC Wing</h2>
+					<span class="position">Competitive Coding &amp; Mentorship</span>
 					<ul class="mt-4">
-						<li>Captained a <strong>12-member team</strong> representing the institute at tournaments including <strong>Inter-IIIT</strong>, <strong>Udghosh (IIT Kanpur)</strong>, and <strong>Spardha (IIT BHU)</strong>, driving tactical coordination and strategy.</li>
+						<li>Conducted intensive coding bootcamps and provided dedicated mentorship to juniors, focusing on <strong>data structures, algorithms, and competitive programming logic</strong>.</li>
 					</ul>
 				</div>
 			</div>
@@ -1048,10 +1053,10 @@
 			<div class="col-md-6 d-flex">
 				<div class="resume-wrap ftco-animate">
 					<span class="date">IIIT Allahabad</span>
-					<h2>Executive Member, GeekHaven CC Wing</h2>
-					<span class="position">Competitive Coding &amp; Mentorship</span>
+					<h2>Volleyball Team Captain</h2>
+					<span class="position">Institute Sports Leadership</span>
 					<ul class="mt-4">
-						<li>Conducted intensive coding bootcamps and provided dedicated mentorship to juniors, focusing on <strong>data structures, algorithms, and competitive programming logic</strong>.</li>
+						<li>Captained a <strong>12-member team</strong> representing the institute at tournaments including <strong>Inter-IIIT</strong>, <strong>Udghosh (IIT Kanpur)</strong>, and <strong>Spardha (IIT BHU)</strong>, driving tactical coordination and strategy.</li>
 					</ul>
 				</div>
 			</div>
@@ -1073,7 +1078,7 @@
     					<h2>B.Tech in Electronics &amp; Communication Engineering</h2>
     					<span class="position">Indian Institute of Information Technology, Allahabad</span>
     					<p class="mt-4"><strong>CGPA:</strong> 7.86 / 10</p>
-						<p style="font-size: 0.9rem; line-height: 1.55;"><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, DBMS, Operating Systems, Computer Networks, OOP, Fundamentals of System Design.</p>
+						<p style="font-size: 0.9rem; line-height: 1.55;"><strong>Relevant Coursework:</strong> OOP, DBMS, OS, Computer Networks, Data Structures &amp; Algorithms, Fundamentals of System Design.</p>
     				</div>
     			</div>
 
@@ -1104,7 +1109,7 @@
 					<div class="col-md-8 heading-section text-center ftco-animate project-intro">
             <h1 class="big big-2">Projects</h1>
             <h2 class="mb-4">Projects</h2>
-            <p>Featured engineering projects showcasing deterministic LLM pipelines, real-time distributed systems, full-stack architecture, and simulations.</p>
+            <p>Featured engineering projects showcasing real-time distributed backends, deterministic GenAI pipelines, full-stack architecture, and simulations.</p>
           </div>
         </div>
 
@@ -1112,32 +1117,8 @@
 					<div class="project-rail" id="project-rail" tabindex="0" aria-label="Featured projects">
 						<article class="project-card ftco-animate">
 							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_5.jpg');">
-									<span class="project-card-number">01 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">AI &amp; LLM Platform &middot; June 2026 – Aug 2026</span>
-										<h3>Interview Buddy</h3>
-										<button class="project-card-flip" type="button" aria-label="View Interview Buddy details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<span class="project-card-tag">AI-Powered Interview Preparation Platform</span>
-									<h3>Interview Buddy</h3>
-									<ul class="project-card-bullets">
-										<li>End-to-end <strong>Google Gemini</strong> LLM pipeline with structured prompt engineering &amp; strict <strong>Zod</strong> schema validation for deterministic JSON outputs.</li>
-										<li><strong>Node.js + Puppeteer</strong> document service automating headless browsers to render LLM-optimized HTML into ATS-friendly PDFs.</li>
-										<li>Hybrid REST auth combining <strong>HTTP-only JWT cookies</strong> and stateful <strong>MongoDB</strong> token blacklisting.</li>
-									</ul>
-									<p class="project-card-stack">Google Gemini (LLM) | Node.js | Express.js | MongoDB | Zod | Puppeteer</p>
-									<a href="https://github.com/Omtambe99/Interview_Buddy" class="project-card-link" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
-								</div>
-							</div>
-						</article>
-
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
 								<div class="project-card-face project-card-front" style="background-image: url('images/proj_2.jpg');">
-									<span class="project-card-number">02 / 05</span>
+									<span class="project-card-number">01 / 05</span>
 									<div class="project-card-front-content">
 										<span class="project-card-tag">Real-Time Platform &middot; Dec 2025 – Feb 2026</span>
 										<h3>Zatpat Food</h3>
@@ -1145,15 +1126,45 @@
 									</div>
 								</div>
 								<div class="project-card-face project-card-content">
-									<span class="project-card-tag">Real-Time Food Delivery Platform</span>
+									<div class="project-card-back-header">
+										<span class="project-card-tag">Real-Time Food Delivery Platform</span>
+										<button class="project-card-unflip" type="button" aria-label="Close Zatpat Food details">&times;</button>
+									</div>
 									<h3>Zatpat Food</h3>
 									<ul class="project-card-bullets">
-										<li>Built shared group cart &amp; <strong>300m Neighbor Batch</strong> engine using <strong>Socket.io rooms</strong> and <strong>MongoDB 2dsphere</strong> geospatial indexing with <strong>Razorpay</strong>, cutting delivery fees up to <strong>80%</strong>.</li>
-										<li>Shipped <strong>45+ REST APIs</strong> &amp; WebSockets across 3 portals (Customer, Owner, Rider) with <strong>httpOnly JWT</strong> &amp; <strong>Token Bucket</strong> rate limiting.</li>
-										<li>Multi-vendor pipeline splitting carts via hash-map grouping, geo-matched rider dispatch, Razorpay verification, &amp; OTP proof.</li>
+										<li>Built a real-time <strong>shared group cart</strong> &amp; <strong>300m Neighbor Batch</strong> engine using <strong>Socket.io rooms</strong> and <strong>MongoDB 2dsphere</strong> indexing, routing pooled orders to one multi-stop rider with <strong>Razorpay</strong>, cutting delivery fees by up to <strong>80%</strong>.</li>
+										<li>Secured <strong>45+ REST APIs</strong> &amp; real-time WebSockets across 3 portals (Customer, Owner, Rider) using JWT-verified <strong>httpOnly cookies</strong> and <strong>Token Bucket</strong> rate limiting.</li>
+										<li>Engineered a multi-vendor order pipeline splitting carts into per-shop sub-orders via <strong>hash-map grouping</strong>, geo-matched rider dispatch, Razorpay verification, &amp; OTP delivery proof.</li>
 									</ul>
-									<p class="project-card-stack">MERN | Socket.io | Redux Toolkit | Leaflet.js | REST APIs</p>
+									<p class="project-card-stack">MERN | Socket.io | Redux Toolkit | Leaflet.js</p>
 									<a href="https://github.com/Omtambe99/Zatpat_food_delivery" class="project-card-link" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
+								</div>
+							</div>
+						</article>
+
+						<article class="project-card ftco-animate">
+							<div class="project-card-inner">
+								<div class="project-card-face project-card-front" style="background-image: url('images/proj_5.jpg');">
+									<span class="project-card-number">02 / 05</span>
+									<div class="project-card-front-content">
+										<span class="project-card-tag">AI &amp; Backend Platform &middot; June 2026 – Aug 2026</span>
+										<h3>Interview Buddy</h3>
+										<button class="project-card-flip" type="button" aria-label="View Interview Buddy details">Hover or tap to explore</button>
+									</div>
+								</div>
+								<div class="project-card-face project-card-content">
+									<div class="project-card-back-header">
+										<span class="project-card-tag">AI-Powered Interview Preparation Platform</span>
+										<button class="project-card-unflip" type="button" aria-label="Close Interview Buddy details">&times;</button>
+									</div>
+									<h3>Interview Buddy</h3>
+									<ul class="project-card-bullets">
+										<li>Engineered a <strong>GenAI pipeline</strong> within an <strong>Express.js</strong> backend, leveraging <strong>Google Gemini</strong> and <strong>Zod</strong> schema validation to transform unstructured AI natural language into deterministic, reliable JSON data objects.</li>
+										<li>Architected a dynamic document generation service using <strong>Node.js + Puppeteer</strong>, instantiating headless browsers to render LLM-optimized HTML payloads into downloadable, ATS-friendly PDFs.</li>
+										<li>Secured API endpoints with a hybrid auth model combining <strong>HTTP-only JWT cookies</strong> and stateful <strong>MongoDB token blacklisting</strong> for immediate session revocation.</li>
+									</ul>
+									<p class="project-card-stack">Node.js | Express.js | MongoDB | GenAI | Puppeteer | Zod</p>
+									<a href="https://github.com/Omtambe99/Interview_Buddy" class="project-card-link" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
 								</div>
 							</div>
 						</article>
@@ -1169,7 +1180,10 @@
 									</div>
 								</div>
 								<div class="project-card-face project-card-content">
-									<span class="project-card-tag">The problem</span>
+									<div class="project-card-back-header">
+										<span class="project-card-tag">The problem</span>
+										<button class="project-card-unflip" type="button" aria-label="Close IIITA SmartDesk details">&times;</button>
+									</div>
 									<h3>IIITA SmartDesk</h3>
 									<p>A unified academic and student management system designed to streamline workflows for large-scale user management.</p>
 									<p class="project-card-stack">React.js | Node.js | Express.js | MongoDB</p>
@@ -1189,7 +1203,10 @@
 									</div>
 								</div>
 								<div class="project-card-face project-card-content">
-									<span class="project-card-tag">The experience</span>
+									<div class="project-card-back-header">
+										<span class="project-card-tag">The experience</span>
+										<button class="project-card-unflip" type="button" aria-label="Close Weather-App details">&times;</button>
+									</div>
 									<h3>Weather-App</h3>
 									<p>A modern weather experience with live conditions, location search, and multi-day forecast trends.</p>
 									<p class="project-card-stack">React.js | JavaScript | CSS3 | OpenWeatherMap</p>
@@ -1209,7 +1226,10 @@
 									</div>
 								</div>
 								<div class="project-card-face project-card-content">
-									<span class="project-card-tag">The system</span>
+									<div class="project-card-back-header">
+										<span class="project-card-tag">The system</span>
+										<button class="project-card-unflip" type="button" aria-label="Close Off-Grid Solar EV Charging details">&times;</button>
+									</div>
 									<h3>Off-Grid Solar EV Charging</h3>
 									<p>A MATLAB/Simulink system integrating photovoltaic generation, MPPT, battery charging, and SOC control.</p>
 									<p class="project-card-stack">MATLAB | Simulink | MPPT | Power Electronics</p>
@@ -1231,55 +1251,16 @@
     </section>
 
 	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <!-- <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="1000">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Cups of coffee</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div> -->
-	
 	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> GitHub  </span> </h2>
-						<div class="heading"> <h4> I love engineering AI/LLM pipelines, scalable backend systems &amp; solving algorithmic challenges </h4>
-						<br>
-						<p><a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-5" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-						</div>
+			<div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<h2>More projects on<span> GitHub  </span> </h2>
+					<div class="heading"> <h4> I love engineering scalable backend systems, real-time architectures &amp; solving algorithmic challenges </h4>
+					<br>
+					<p><a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-5" target="_blank" rel="noopener noreferrer">GitHub</a></p>
 					</div>
 				</div>
-			<!-- </div> -->
+			</div>
 		</div>
 	</section>
 
@@ -1331,7 +1312,7 @@
           			<span class="icon-globe"></span>
           		</div>
           		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1f0fYCy3OOefrqui07FlCpM-ECaHsbpAH/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume Link</a></p>
+	            <p><a href="https://drive.google.com/file/d/1MkbIgoCukuht-tEv_Qv1UAgsaDsVD7gu/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume Link</a></p>
 	          </div>
           </div>
         </div>
@@ -1430,9 +1411,61 @@
 			projectRail.querySelectorAll('.project-card-flip').forEach(function (flipButton) {
 				flipButton.addEventListener('click', function () {
 					var projectCard = flipButton.closest('.project-card');
-					projectCard.classList.toggle('is-flipped');
+					projectCard.classList.add('is-flipped');
 				});
 			});
+
+			projectRail.querySelectorAll('.project-card-unflip').forEach(function (unflipButton) {
+				unflipButton.addEventListener('click', function () {
+					var projectCard = unflipButton.closest('.project-card');
+					projectCard.classList.remove('is-flipped');
+				});
+			});
+		}());
+
+		(function () {
+			var typingAnimationElement = document.getElementById('typing-animation');
+			if (!typingAnimationElement) {
+				return;
+			}
+
+			var typingTexts = [
+				'Software Developer',
+				'Backend Engineer',
+				'Codeforces Expert',
+				'Full-Stack Builder'
+			];
+
+			var textIndex = 0;
+			var charIndex = 0;
+			var isDeleting = false;
+
+			function tickTyping() {
+				var currentText = typingTexts[textIndex];
+
+				if (isDeleting) {
+					charIndex--;
+					typingAnimationElement.textContent = currentText.slice(0, charIndex);
+					if (charIndex === 0) {
+						isDeleting = false;
+						textIndex = (textIndex + 1) % typingTexts.length;
+						setTimeout(tickTyping, 350);
+						return;
+					}
+					setTimeout(tickTyping, 55);
+				} else {
+					charIndex++;
+					typingAnimationElement.textContent = currentText.slice(0, charIndex);
+					if (charIndex === currentText.length) {
+						isDeleting = true;
+						setTimeout(tickTyping, 1400);
+						return;
+					}
+					setTimeout(tickTyping, 105);
+				}
+			}
+
+			tickTyping();
 		}());
 	</script>
     

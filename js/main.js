@@ -84,9 +84,13 @@
 	
 
 	var carousel = function() {
+		var slideCount = $('.home-slider .slider-item').length;
 		$('.home-slider').owlCarousel({
-	    loop:true,
-	    autoplay: true,
+	    loop: slideCount > 1,
+	    autoplay: slideCount > 1,
+	    dots: slideCount > 1,
+	    mouseDrag: slideCount > 1,
+	    touchDrag: slideCount > 1,
 	    margin:0,
 	    animateOut: 'fadeOut',
 	    animateIn: 'fadeIn',
