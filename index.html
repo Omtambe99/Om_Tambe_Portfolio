@@ -1,1474 +1,338 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Om Tambe | Software, Backend &amp; AI Engineer</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Portfolio of Om Tambe — Software, Backend &amp; AI Engineer at IIIT Allahabad. Codeforces Expert, Flipkart GRiD 8.0 Semi-Finalist, Hero Campus Challenge Season 10 Top 5 National Finalist.">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Typing animation */
-#typing-animation {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  line-height: 1.4;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  white-space: nowrap;
-  vertical-align: middle;
-}
-
-#typing-animation::after {
-  content: "";
-  display: inline-block;
-  width: 3px;
-  height: 0.9em;
-  margin-left: 4px;
-  background-color: #ffbd39;
-  animation: typing-cursor 0.75s step-end infinite;
-}
-
-@keyframes typing-cursor {
-  0%, 100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0;
-  }
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-/* Resume cards equal height layout */
-.resume-wrap {
-  display: flex;
-  flex-direction: column;
-}
-
-.resume-wrap ul {
-  padding-left: 1.15rem;
-}
-
-.resume-wrap ul li {
-  margin-bottom: 0.45rem;
-}
-
-/* Coding profiles panel */
-.coding-profiles-panel {
-	width: 100%;
-	margin: 2.5rem auto 0;
-	padding: 1.75rem;
-	border: 1px solid rgba(255, 255, 255, 0.14);
-	border-radius: 12px;
-	background: #101318;
-	box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
-}
-
-.coding-profiles-header {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: baseline;
-	justify-content: space-between;
-	gap: 0.5rem 1rem;
-	margin-bottom: 1.25rem;
-}
-
-.coding-profiles-header h3 {
-	margin: 0;
-	color: #fff;
-	font-size: 1.35rem;
-	font-weight: 700;
-}
-
-.coding-profiles-header p {
-	margin: 0;
-	color: rgba(255, 255, 255, 0.72);
-	font-size: 0.92rem;
-}
-
-.coding-profile-grid {
-	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
-	gap: 1rem;
-}
-
-.coding-profile-card {
-	display: flex;
-	flex-direction: column;
-	padding: 1.15rem 1.2rem;
-	border: 1px solid rgba(255, 255, 255, 0.12);
-	border-radius: 10px;
-	background: rgba(255, 255, 255, 0.04);
-	transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
-}
-
-.coding-profile-card:hover {
-	transform: translateY(-3px);
-	border-color: rgba(255, 189, 57, 0.65);
-	background: rgba(255, 255, 255, 0.07);
-}
-
-.coding-profile-platform {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 0.5rem;
-	margin-bottom: 0.45rem;
-}
-
-.coding-profile-platform strong {
-	color: #fff;
-	font-size: 1.05rem;
-}
-
-.coding-profile-badge {
-	padding: 0.2rem 0.55rem;
-	border-radius: 999px;
-	background: rgba(255, 189, 57, 0.16);
-	color: #ffbd39;
-	font-size: 0.72rem;
-	font-weight: 700;
-	letter-spacing: 0.04em;
-	white-space: nowrap;
-}
-
-.coding-profile-handle {
-	color: rgba(255, 255, 255, 0.55);
-	font-size: 0.8rem;
-	margin-bottom: 0.5rem;
-}
-
-.coding-profile-meta {
-	color: rgba(255, 255, 255, 0.8);
-	font-size: 0.85rem;
-	line-height: 1.45;
-	margin-bottom: 0.85rem;
-}
-
-.coding-profile-cta {
-	margin-top: auto;
-	color: #ffbd39;
-	font-size: 0.78rem;
-	font-weight: 700;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
-}
-
-.coding-profile-cta:hover {
-	color: #fff;
-}
-
-.coding-links {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.75rem;
-	margin: 0;
-}
-
-.coding-links .btn {
-	min-width: 112px;
-	margin: 0;
-	text-align: center;
-}
-
-/* Technical skills grid in Resume section */
-.skills-grid {
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 1.25rem;
-}
-
-.skill-category-card {
-	background: rgba(255, 255, 255, 0.08);
-	border: 1px solid rgba(255, 255, 255, 0.1);
-	border-radius: 6px;
-	padding: 1.35rem 1.5rem;
-}
-
-.skill-category-card--wide {
-	grid-column: 1 / -1;
-}
-
-.skill-category-card h3 {
-	color: #ffbd39;
-	font-size: 1rem;
-	font-weight: 700;
-	letter-spacing: 0.05em;
-	text-transform: uppercase;
-	margin-bottom: 0.85rem;
-}
-
-.skill-tags {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.5rem;
-}
-
-.skill-tag {
-	display: inline-block;
-	padding: 0.35rem 0.75rem;
-	border-radius: 999px;
-	background: rgba(255, 255, 255, 0.08);
-	border: 1px solid rgba(255, 255, 255, 0.14);
-	color: rgba(255, 255, 255, 0.9);
-	font-size: 0.82rem;
-	line-height: 1.3;
-}
-
-.resume-inline-links {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.6rem;
-	margin-top: auto;
-	padding-top: 0.85rem;
-}
-
-.resume-inline-links a {
-	padding: 0.3rem 0.75rem;
-	border: 1px solid rgba(255, 189, 57, 0.6);
-	border-radius: 999px;
-	color: #ffbd39;
-	font-size: 0.76rem;
-	font-weight: 600;
-	transition: background 0.2s ease, color 0.2s ease;
-}
-
-.resume-inline-links a:hover {
-	background: #ffbd39;
-	color: #111;
-}
-
-/* Project rail */
-#project-section {
-	position: relative;
-	overflow: hidden;
-	background: linear-gradient(180deg, #000 0%, #090909 100%);
-}
-
-.project-intro {
-	max-width: 700px;
-}
-
-.project-rail-wrap {
-	position: relative;
-	margin: 0 -15px;
-	padding: 0 15px 2rem;
-}
-
-.project-rail {
-	display: flex;
-	gap: 1.5rem;
-	overflow-x: auto;
-	scroll-behavior: smooth;
-	scroll-snap-type: x mandatory;
-	padding: 0.75rem 0.25rem 1.5rem;
-	-ms-overflow-style: none;
-	scrollbar-width: none;
-}
-
-.project-rail::-webkit-scrollbar {
-	display: none;
-}
-
-.project-card {
-	position: relative;
-	flex: 0 0 calc((100% - 3rem) / 3);
-	min-width: 280px;
-	min-height: 540px;
-	height: 540px;
-	scroll-snap-align: start;
-	perspective: 1200px;
-}
-
-.project-card-inner {
-	position: relative;
-	width: 100%;
-	height: 100%;
-	transform-style: preserve-3d;
-	transition: transform 0.75s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.project-card:hover .project-card-inner,
-.project-card:focus-within .project-card-inner,
-.project-card.is-flipped .project-card-inner {
-	transform: rotateY(180deg);
-}
-
-.project-card-face {
-	position: absolute;
-	inset: 0;
-	overflow: hidden;
-	border: 1px solid rgba(255, 255, 255, 0.14);
-	border-radius: 16px;
-	backface-visibility: hidden;
-	background: #111;
-	box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
-}
-
-.project-card-front {
-	display: flex;
-	flex-direction: column;
-	justify-content: flex-end;
-	background-size: cover;
-	background-position: center;
-}
-
-.project-card-front::after {
-	position: absolute;
-	inset: 0;
-	content: "";
-	background: linear-gradient(180deg, rgba(0, 0, 0, 0.02) 20%, rgba(0, 0, 0, 0.9) 100%);
-	transition: background 0.35s ease;
-}
-
-.project-card:hover .project-card-front::after,
-.project-card.is-flipped .project-card-front::after {
-	background: rgba(0, 0, 0, 0.35);
-}
-
-.project-card-number {
-	position: absolute;
-	top: 1rem;
-	left: 1rem;
-	z-index: 1;
-	color: #ffbd39;
-	font-size: 0.7rem;
-	font-weight: 700;
-	letter-spacing: 0.16em;
-}
-
-.project-card-front-content {
-	position: relative;
-	z-index: 1;
-	padding: 1.5rem;
-}
-
-.project-card-front-content .project-card-tag {
-	margin-bottom: 0.4rem;
-}
-
-.project-card-front-content h3 {
-	margin-bottom: 1rem;
-	font-size: 1.55rem;
-}
-
-.project-card-front-content h3 a {
-	color: #fff;
-}
-
-.project-card-flip {
-	position: relative;
-	z-index: 1;
-	border: 0;
-	padding: 0;
-	background: transparent;
-	color: rgba(255, 255, 255, 0.75);
-	cursor: pointer;
-	font-size: 0.7rem;
-	font-weight: 700;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
-}
-
-.project-card-flip:hover,
-.project-card-flip:focus {
-	color: #ffbd39;
-	outline: none;
-}
-
-.project-card-content {
-	display: flex;
-	flex-direction: column;
-	padding: 1.35rem 1.35rem 1.5rem;
-	transform: rotateY(180deg);
-	overflow-y: auto;
-}
-
-.project-card-back-header {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 0.5rem;
-	margin-bottom: 0.45rem;
-}
-
-.project-card-back-header .project-card-tag {
-	margin-bottom: 0;
-}
-
-.project-card-unflip {
-	border: 0;
-	padding: 0.15rem 0.45rem;
-	border-radius: 4px;
-	background: rgba(255, 255, 255, 0.08);
-	color: rgba(255, 255, 255, 0.7);
-	font-size: 0.72rem;
-	line-height: 1.2;
-	cursor: pointer;
-}
-
-.project-card-unflip:hover,
-.project-card-unflip:focus {
-	color: #ffbd39;
-	outline: none;
-}
-
-.project-card-bullets {
-	margin: 0 0 0.75rem;
-	padding-left: 1.1rem;
-	color: rgba(255, 255, 255, 0.78);
-	font-size: 0.79rem;
-	line-height: 1.5;
-}
-
-.project-card-bullets li {
-	margin-bottom: 0.45rem;
-}
-
-.project-card-tag {
-	margin-bottom: 0.7rem;
-	color: #ffbd39;
-	font-size: 0.68rem;
-	font-weight: 700;
-	letter-spacing: 0.14em;
-	text-transform: uppercase;
-}
-
-.project-card h3 {
-	margin-bottom: 0.75rem;
-	font-size: 1.35rem;
-}
-
-.project-card h3 a {
-	color: #fff;
-}
-
-.project-card p {
-	margin-bottom: 0.7rem;
-	color: rgba(255, 255, 255, 0.68);
-	font-size: 0.88rem;
-	line-height: 1.7;
-}
-
-.project-card-stack {
-	margin-top: auto !important;
-	color: #ffbd39 !important;
-	font-size: 0.74rem !important;
-	font-weight: 600;
-}
-
-.project-card-link {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	margin-top: 0.8rem;
-	padding: 0.75rem 1rem;
-	border: 1px solid #ffbd39;
-	border-radius: 999px;
-	color: #ffbd39 !important;
-	font-size: 0.72rem;
-	font-weight: 700;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-	transition: background 0.25s ease, color 0.25s ease;
-}
-
-.project-card-link:hover,
-.project-card-link:focus {
-	background: #ffbd39;
-	color: #111 !important;
-}
-
-.project-rail-controls {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	margin-top: 0.75rem;
-}
-
-.project-rail-buttons {
-	display: flex;
-	gap: 0.6rem;
-}
-
-.project-rail-button {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	width: 44px;
-	height: 44px;
-	border: 1px solid rgba(255, 255, 255, 0.3);
-	border-radius: 50%;
-	background: transparent;
-	color: #fff;
-	cursor: pointer;
-	transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
-}
-
-.project-rail-button:hover,
-.project-rail-button:focus {
-	border-color: #ffbd39;
-	background: #ffbd39;
-	color: #111;
-	outline: none;
-}
-
-.project-rail-status {
-	color: rgba(255, 255, 255, 0.55);
-	font-size: 0.72rem;
-	font-weight: 600;
-	letter-spacing: 0.12em;
-	text-transform: uppercase;
-}
-
-@media (max-width: 991.98px) {
-	.coding-profile-grid {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-
-	.skills-grid {
-		grid-template-columns: 1fr;
-	}
-
-	.project-card {
-		flex-basis: calc((100% - 1.5rem) / 2);
-	}
-}
-
-@media (max-width: 767.98px) {
-	.coding-profiles-panel {
-		padding: 1.15rem;
-	}
-
-	.coding-profile-grid {
-		grid-template-columns: 1fr;
-	}
-
-	.project-rail-wrap {
-		margin: 0 -10px;
-		padding: 0 10px 1rem;
-	}
-
-	.project-card {
-		flex-basis: 86vw;
-		min-height: 0;
-		height: 520px;
-	}
-
-	.project-rail-controls {
-		margin-top: 0.25rem;
-	}
-}
-
-
-</style>
-
-<!-- NAVBAR: make background fully opaque and span full width -->
-<style>
-	.ftco-navbar-light, #ftco-navbar, .site-navbar-target {
-		background-color: #000 !important;
-		background: #000 !important;
-		z-index: 99999 !important;
-		width: 100%;
-		left: 0;
-		right: 0;
-	}
-	.ftco-navbar-light .navbar-nav .nav-link,
-	.ftco-navbar-light .navbar-brand {
-		color: #fff !important;
-	}
-	.ftco-navbar-light .container { background: transparent !important; }
-</style>
-
-<!-- HERO IMAGE: responsive styling with rounded corners and edge fade -->
-<style>
-  @media (min-width: 1200px) {
-    .hero .one-third.img {
-      background-size: 75% !important;
-      background-repeat: no-repeat !important;
-      background-position: center !important;
-      border-radius: 20px !important;
-      box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.4) !important;
-      overflow: hidden !important;
-    }
-  }
-  @media (min-width: 992px) and (max-width: 1199.98px) {
-    .hero .one-third.img {
-      border-radius: 15px !important;
-      box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.3) !important;
-      overflow: hidden !important;
-    }
-  }
-  @media (max-width: 991.98px) {
-    .hero .one-third.img {
-      border-radius: 10px !important;
-      box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.2) !important;
-      overflow: hidden !important;
-    }
-  }
-</style>
-
-	</head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Om Tambe</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider owl-carousel">
-	       <div class="slider-item">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-				<div class="one-third order-md-last img" style="background-image: url(images/bg_1.png); height: 100%; object-fit: contain; padding-top: 500px;">
-					<div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Om Tambe</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation" aria-live="polite"></span>
-
-						<br>
-						<br>
-			            <h2>Software, Backend &amp; AI Engineer</h2>
-						<div class="hero-actions">
-							<a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">My Works</a>
-							<a href="#project-section" class="btn btn-white btn-outline-white py-3 px-4">Projects</a>
-						</div>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container marging">
-			<div class="row d-flex align-items-stretch">
-				<div class="col-md-6 col-lg-5 d-flex">
-					<div class="img-about img d-flex align-items-stretch">
-						<div class="overlay">
-							<div class="row">
-								<div class="col-sm-6 col-md-5">
-								  <div class="about-img">
-									<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="Om Tambe">
-								  </div>
-								</div>
-								<!-- Details next to profile image -->
-								<div class="col-sm-6 col-md-7">
-								  <div class="about-info">
-									<p><span class="title-s">Name: </span> <span>Om Tambe</span></p>
-									<p><span class="title-s">Job Role: </span> <span>Software, Backend &amp; AI Engineer</span></p>
-									<p><span class="title-s">Address: </span> <span>Prayagraj, UP, India</span></p>
-								  </div>
-								</div>
-							  </div>
-
-							<div class="skill-mf">
-								<p class="title-s">Core Strengths</p>
-								<span>• C++ / DSA &amp; Competitive Programming</span> <span class="pull-right">92%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 92%;" aria-valuenow="92" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-								<span>• Backend Systems (Node.js, Express.js, REST APIs)</span> <span class="pull-right">90%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-								<span>• Databases &amp; Caching (MongoDB, PostgreSQL, MySQL, Redis)</span> <span class="pull-right">88%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-								<span>• Real-Time &amp; Frontend (Socket.io, React.js, Redux)</span> <span class="pull-right">85%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-								<span>• Cloud, DevOps &amp; GenAI (Docker, AWS, Google Gemini)</span> <span class="pull-right">82%</span>
-								<div class="progress">
-									<div class="progress-bar" role="progressbar" style="width: 82%;" aria-valuenow="82" aria-valuemin="0"
-										aria-valuemax="100"></div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				
-				<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-					<div class="row justify-content-start pb-3">
-						<div class="col-md-12 heading-section ftco-animate">
-							
-							<h1 class="big">About</h1>
-							<h2 class="mb-4">About Me</h2>
-							
-							<p>Software, Backend &amp; AI Engineer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad (2023–2027). Experienced in architecting scalable REST APIs, real-time Socket.io &amp; MERN backends, deterministic Google Gemini (GenAI) pipelines, and optimizing database query performance in open source. Solved 1100+ algorithmic problems (Codeforces Expert, LeetCode 1773, CodeChef 1849), Flipkart GRiD 8.0 Semi-Finalist, and Hero Campus Challenge Season 10 Top 5 National Finalist.</p>
-							<ul class="about-info mt-4 px-md-0 px-2">
-								<li class="d-flex"><span>Profile:</span> <span>Software, Backend &amp; AI Engineer</span></li>
-								<li class="d-flex"><span>Domain:</span> <span>AI Systems, Backend Engineering, Distributed APIs &amp; Real-Time Web</span></li>
-								<li class="d-flex"><span>Education:</span> <span>B.Tech in ECE, IIIT Allahabad (Aug 2023 – May 2027 · CGPA: 7.86)</span></li>
-								<li class="d-flex"><span>Languages:</span> <span>C, C++, Java, JavaScript (ES6+), Python</span></li>
-								<li class="d-flex"><span>Frameworks:</span> <span>React.js, Redux Toolkit, Node.js, Express.js, Socket.io</span></li>
-								<li class="d-flex"><span>Databases:</span> <span>MongoDB, PostgreSQL, MySQL, Redis</span></li>
-								<li class="d-flex"><span>Cloud &amp; Tools:</span> <span>AWS (EC2, S3), Docker, Firebase, Git/GitHub, Google Gemini (GenAI)</span></li>
-								<li class="d-flex"><span>Spoken:</span> <span>English, Hindi, Marathi</span></li>
-							</ul>
-						</div>
-					</div>
-
-					<div class="counter-wrap marging ftco-animate d-flex mt-md-3">
-						<div class="text">
-							<p class="mb-2">
-								<span class="number" data-number="1100">0</span> <span>+</span>
-								<span>&nbsp; Algorithmic Problems Solved</span>
-							</p>
-							<p class="mb-4" style="font-size: 0.95rem; color: rgba(255, 255, 255, 0.72);">Codeforces Expert &middot; CodeChef 1849 (Global Ranks 177 &amp; 226) &middot; LeetCode 1773</p>
-							<div class="coding-links" aria-label="Coding and developer profiles">
-								<a href="https://codeforces.com/profile/Omtambe09" class="btn btn-white btn-outline-white py-3 px-4" target="_blank" rel="noopener noreferrer">Codeforces</a>
-								<a href="https://www.codechef.com/users/alphaq09" class="btn btn-white btn-outline-white py-3 px-4" target="_blank" rel="noopener noreferrer">CodeChef</a>
-								<a href="https://leetcode.com/u/omtambe09/" class="btn btn-white btn-outline-white py-3 px-4" target="_blank" rel="noopener noreferrer">LeetCode</a>
-								<a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">GitHub</a>
-								<a href="https://www.linkedin.com/in/om-tambe09/" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
-			<div class="row">
-				<div class="col-12">
-					<div class="coding-profiles-panel ftco-animate" aria-label="Coding profiles overview">
-						<div class="coding-profiles-header">
-							<h3>Coding &amp; Developer Profiles</h3>
-							<p>1100+ algorithmic problems solved across competitive programming platforms</p>
-						</div>
-						<div class="coding-profile-grid">
-							<a href="https://codeforces.com/profile/Omtambe09" class="coding-profile-card" target="_blank" rel="noopener noreferrer">
-								<div class="coding-profile-platform">
-									<strong>Codeforces</strong>
-									<span class="coding-profile-badge">Expert</span>
-								</div>
-								<div class="coding-profile-handle">@Omtambe09</div>
-								<p class="coding-profile-meta">Attained Expert rank through algorithmic problem solving &amp; rated contests.</p>
-								<span class="coding-profile-cta">Open Profile &rarr;</span>
-							</a>
-
-							<a href="https://www.codechef.com/users/alphaq09" class="coding-profile-card" target="_blank" rel="noopener noreferrer">
-								<div class="coding-profile-platform">
-									<strong>CodeChef</strong>
-									<span class="coding-profile-badge">1849 Rating</span>
-								</div>
-								<div class="coding-profile-handle">@alphaq09</div>
-								<p class="coding-profile-meta">Peak Contest Global Ranks: 177 &amp; 226 in competitive Starters rounds.</p>
-								<span class="coding-profile-cta">Open Profile &rarr;</span>
-							</a>
-
-							<a href="https://leetcode.com/u/omtambe09/" class="coding-profile-card" target="_blank" rel="noopener noreferrer">
-								<div class="coding-profile-platform">
-									<strong>LeetCode</strong>
-									<span class="coding-profile-badge">1773 Rating</span>
-								</div>
-								<div class="coding-profile-handle">@omtambe09</div>
-								<p class="coding-profile-meta">Consistent contest performance &amp; deep DSA mastery across topics.</p>
-								<span class="coding-profile-cta">Open Profile &rarr;</span>
-							</a>
-
-							<a href="https://github.com/Omtambe99" class="coding-profile-card" target="_blank" rel="noopener noreferrer">
-								<div class="coding-profile-platform">
-									<strong>GitHub</strong>
-									<span class="coding-profile-badge">Omtambe99</span>
-								</div>
-								<div class="coding-profile-handle">github.com/Omtambe99</div>
-								<p class="coding-profile-meta">Backend systems, real-time MERN apps, GenAI pipelines &amp; OpenCode open-source work.</p>
-								<span class="coding-profile-cta">View Repositories &rarr;</span>
-							</a>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Software, Backend &amp; AI Engineer pursuing B.Tech in Electronics and Communication Engineering at IIIT Allahabad. Experienced in building real-time Socket.io &amp; MERN backends, deterministic Google Gemini (GenAI) pipelines, and optimizing database and API latency. Solved 1100+ algorithmic problems (Codeforces Expert, CodeChef 1849, LeetCode 1773), Flipkart GRiD 8.0 Semi-Finalist, and Hero Campus Challenge Top 5 National Finalist.</p>
-        		<p class="text-center">
-				<a href="https://drive.google.com/file/d/1MkbIgoCukuht-tEv_Qv1UAgsaDsVD7gu/view?usp=drive_link" class="btn btn-primary py-3 px-4" target="_blank" rel="noopener noreferrer">View Resume</a></p>  
-		</div>
-        </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-			<div class="col-md-12">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">Nov 2024 – Jan 2025</span>
-					<h2>Open Source Contributor</h2>
-					<span class="position">OpenCode, IIIT Allahabad</span>
-					<ul class="mt-4">
-						<li>Resolved <strong>N+1 database querying bottlenecks</strong> by employing eager loading, decreasing redundant database round-trips and improving overall endpoint latency by <strong>40%</strong>.</li>
-						<li>Implemented <strong>offset-based API pagination</strong> for data-intensive <strong>RESTful endpoints</strong>, reducing JSON payload size by up to <strong>85%</strong> and significantly lowering server memory consumption.</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Achievements &amp; Certifications</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-
-		<div class="row">
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">1100+ Problems</span>
-					<h2>Competitive Programming &amp; DSA</h2>
-					<span class="position">Codeforces Expert &middot; LeetCode 1773 &middot; CodeChef 1849</span>
-					<ul class="mt-4">
-						<li>Solved <strong>1100+ algorithmic problems</strong> across competitive programming platforms.</li>
-						<li>Attained <strong>Codeforces Expert</strong>, <strong>LeetCode 1773</strong>, and <strong>CodeChef 1849</strong> (Peak Contest Global Ranks: <strong>177 &amp; 226</strong>).</li>
-					</ul>
-					<div class="resume-inline-links">
-						<a href="https://codeforces.com/profile/Omtambe09" target="_blank" rel="noopener noreferrer">Codeforces &nearr;</a>
-						<a href="https://www.codechef.com/users/alphaq09" target="_blank" rel="noopener noreferrer">CodeChef &nearr;</a>
-						<a href="https://leetcode.com/u/omtambe09/" target="_blank" rel="noopener noreferrer">LeetCode &nearr;</a>
-					</div>
-				</div>
-			</div>
-
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">Sep 2026</span>
-					<h2>Flipkart GRiD 8.0 Semi-Finalist</h2>
-					<span class="position">Flipkart Flagship Engineering Challenge</span>
-					<ul class="mt-4">
-						<li>Qualified as a <strong>Semi-Finalist</strong> among worldwide participants in <strong>Flipkart's flagship engineering challenge</strong>, demonstrating strong algorithmic problem-solving and system engineering skills.</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">Top 5 National Finalist</span>
-					<h2>Hero Campus Challenge Season 10</h2>
-					<span class="position">Top 0.002% of 250,000+ Participants</span>
-					<ul class="mt-4">
-						<li>Ranked in the <strong>top 0.002%</strong> among <strong>250,000+ participants</strong> nationwide.</li>
-						<li>Engineered a hybrid <strong>Machine Learning (ML)</strong> pipeline to automate insurance claim estimations for <strong>Hero MotoCorp</strong>, employing pixel-level damage segmentation and <strong>Monte Carlo (MC) Dropout</strong> for uncertainty scoring.</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">2023</span>
-					<h2>Analytical &amp; Quantitative Aptitude</h2>
-					<span class="position">Joint Entrance Examination (JEE) Main 2023</span>
-					<ul class="mt-4">
-						<li>Secured a rank in the <strong>top 0.6%</strong> among <strong>1.5 Million+ candidates</strong> nationwide in the Joint Entrance Examination (JEE) Main 2023.</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Technical Skills</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-
-		<div class="skills-grid ftco-animate">
-			<div class="skill-category-card skill-category-card--wide">
-				<h3>Frameworks &amp; Libraries</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">React.js</span>
-					<span class="skill-tag">Redux Toolkit</span>
-					<span class="skill-tag">Node.js</span>
-					<span class="skill-tag">Express.js</span>
-					<span class="skill-tag">Socket.io</span>
-				</div>
-			</div>
-
-			<div class="skill-category-card">
-				<h3>Languages</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">C</span>
-					<span class="skill-tag">C++</span>
-					<span class="skill-tag">Java</span>
-					<span class="skill-tag">JavaScript (ES6+)</span>
-					<span class="skill-tag">Python</span>
-				</div>
-			</div>
-
-			<div class="skill-category-card">
-				<h3>Databases</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">MongoDB</span>
-					<span class="skill-tag">PostgreSQL</span>
-					<span class="skill-tag">MySQL</span>
-					<span class="skill-tag">Redis</span>
-				</div>
-			</div>
-
-			<div class="skill-category-card">
-				<h3>Cloud &amp; DevOps</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">AWS (EC2, S3)</span>
-					<span class="skill-tag">Docker</span>
-					<span class="skill-tag">Firebase</span>
-				</div>
-			</div>
-
-			<div class="skill-category-card">
-				<h3>Developer Tools</h3>
-				<div class="skill-tags">
-					<span class="skill-tag">Git / GitHub</span>
-					<span class="skill-tag">Postman</span>
-					<span class="skill-tag">Linux</span>
-					<span class="skill-tag">REST APIs</span>
-					<span class="skill-tag">Google Gemini (GenAI)</span>
-				</div>
-			</div>
-		</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Positions of Responsibility</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-
-		<div class="row">
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">IIIT Allahabad</span>
-					<h2>Executive Member, GeekHaven CC Wing</h2>
-					<span class="position">Competitive Coding &amp; Mentorship</span>
-					<ul class="mt-4">
-						<li>Conducted intensive coding bootcamps and provided dedicated mentorship to juniors, focusing on <strong>data structures, algorithms, and competitive programming logic</strong>.</li>
-					</ul>
-				</div>
-			</div>
-
-			<div class="col-md-6 d-flex">
-				<div class="resume-wrap ftco-animate">
-					<span class="date">IIIT Allahabad</span>
-					<h2>Volleyball Team Captain</h2>
-					<span class="position">Institute Sports Leadership</span>
-					<ul class="mt-4">
-						<li>Captained a <strong>12-member team</strong> representing the institute at tournaments including <strong>Inter-IIIT</strong>, <strong>Udghosh (IIT Kanpur)</strong>, and <strong>Spardha (IIT BHU)</strong>, driving tactical coordination and strategy.</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-4 d-flex">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Aug 2023 – May 2027</span>
-    					<h2>B.Tech in Electronics &amp; Communication Engineering</h2>
-    					<span class="position">Indian Institute of Information Technology, Allahabad</span>
-    					<p class="mt-4"><strong>CGPA:</strong> 7.86 / 10</p>
-						<p style="font-size: 0.9rem; line-height: 1.55;"><strong>Relevant Coursework:</strong> OOP, DBMS, OS, Computer Networks, Data Structures &amp; Algorithms, Fundamentals of System Design.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-4 d-flex">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2021 – 2022</span>
-    					<h2>Higher Secondary School</h2>
-    					<span class="position">Atma Malik International School</span>
-    					<p class="mt-4">Percentage: 85.4%</p>
-    				</div>
-				</div>
-    			<div class="col-md-4 d-flex">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2019 – 2020</span>
-    					<h2>Secondary School</h2>
-    					<span class="position">Sanjivani Academy</span>
-    					<p class="mt-4">Percentage: 89.6%</p>
-    				</div>
-				</div>
-    		</div>
-    	</div>
-    </section>
-
-   
-<section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-					<div class="col-md-8 heading-section text-center ftco-animate project-intro">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>Featured engineering projects showcasing real-time distributed backends, deterministic GenAI pipelines, full-stack architecture, and simulations.</p>
-          </div>
-        </div>
-
-				<div class="project-rail-wrap">
-					<div class="project-rail" id="project-rail" tabindex="0" aria-label="Featured projects">
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_2.jpg');">
-									<span class="project-card-number">01 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">Real-Time Platform &middot; Dec 2025 – Feb 2026</span>
-										<h3>Zatpat Food</h3>
-										<button class="project-card-flip" type="button" aria-label="View Zatpat Food details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<div class="project-card-back-header">
-										<span class="project-card-tag">Real-Time Food Delivery Platform</span>
-										<button class="project-card-unflip" type="button" aria-label="Close Zatpat Food details">&times;</button>
-									</div>
-									<h3>Zatpat Food</h3>
-									<ul class="project-card-bullets">
-										<li>Built a real-time <strong>shared group cart</strong> &amp; <strong>300m Neighbor Batch</strong> engine using <strong>Socket.io rooms</strong> and <strong>MongoDB 2dsphere</strong> indexing, routing pooled orders to one multi-stop rider with <strong>Razorpay</strong>, cutting delivery fees by up to <strong>80%</strong>.</li>
-										<li>Secured <strong>45+ REST APIs</strong> &amp; real-time WebSockets across 3 portals (Customer, Owner, Rider) using JWT-verified <strong>httpOnly cookies</strong> and <strong>Token Bucket</strong> rate limiting.</li>
-										<li>Engineered a multi-vendor order pipeline splitting carts into per-shop sub-orders via <strong>hash-map grouping</strong>, geo-matched rider dispatch, Razorpay verification, &amp; OTP delivery proof.</li>
-									</ul>
-									<p class="project-card-stack">MERN | Socket.io | Redux Toolkit | Leaflet.js</p>
-									<a href="https://github.com/Omtambe99/Zatpat_food_delivery" class="project-card-link" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
-								</div>
-							</div>
-						</article>
-
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_5.jpg');">
-									<span class="project-card-number">02 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">AI &amp; Backend Platform &middot; June 2026 – Aug 2026</span>
-										<h3>Interview Buddy</h3>
-										<button class="project-card-flip" type="button" aria-label="View Interview Buddy details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<div class="project-card-back-header">
-										<span class="project-card-tag">AI-Powered Interview Preparation Platform</span>
-										<button class="project-card-unflip" type="button" aria-label="Close Interview Buddy details">&times;</button>
-									</div>
-									<h3>Interview Buddy</h3>
-									<ul class="project-card-bullets">
-										<li>Engineered a <strong>GenAI pipeline</strong> within an <strong>Express.js</strong> backend, leveraging <strong>Google Gemini</strong> and <strong>Zod</strong> schema validation to transform unstructured AI natural language into deterministic, reliable JSON data objects.</li>
-										<li>Architected a dynamic document generation service using <strong>Node.js + Puppeteer</strong>, instantiating headless browsers to render LLM-optimized HTML payloads into downloadable, ATS-friendly PDFs.</li>
-										<li>Secured API endpoints with a hybrid auth model combining <strong>HTTP-only JWT cookies</strong> and stateful <strong>MongoDB token blacklisting</strong> for immediate session revocation.</li>
-									</ul>
-									<p class="project-card-stack">Node.js | Express.js | MongoDB | GenAI | Puppeteer | Zod</p>
-									<a href="https://github.com/Omtambe99/Interview_Buddy" class="project-card-link" target="_blank" rel="noopener noreferrer">Source Code on GitHub</a>
-								</div>
-							</div>
-						</article>
-
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_1.jpg');">
-									<span class="project-card-number">03 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">Campus Systems</span>
-										<h3>IIITA SmartDesk</h3>
-										<button class="project-card-flip" type="button" aria-label="View IIITA SmartDesk details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<div class="project-card-back-header">
-										<span class="project-card-tag">The problem</span>
-										<button class="project-card-unflip" type="button" aria-label="Close IIITA SmartDesk details">&times;</button>
-									</div>
-									<h3>IIITA SmartDesk</h3>
-									<p>A unified academic and student management system designed to streamline workflows for large-scale user management.</p>
-									<p class="project-card-stack">React.js | Node.js | Express.js | MongoDB</p>
-									<a href="https://github.com/Omtambe99/IIITA_SmartDesk" class="project-card-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-								</div>
-							</div>
-						</article>
-
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_3.jpg');">
-									<span class="project-card-number">04 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">Live Data</span>
-										<h3>Weather-App</h3>
-										<button class="project-card-flip" type="button" aria-label="View Weather-App details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<div class="project-card-back-header">
-										<span class="project-card-tag">The experience</span>
-										<button class="project-card-unflip" type="button" aria-label="Close Weather-App details">&times;</button>
-									</div>
-									<h3>Weather-App</h3>
-									<p>A modern weather experience with live conditions, location search, and multi-day forecast trends.</p>
-									<p class="project-card-stack">React.js | JavaScript | CSS3 | OpenWeatherMap</p>
-									<a href="https://github.com/Omtambe99/Weather-app" class="project-card-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-								</div>
-							</div>
-						</article>
-
-						<article class="project-card ftco-animate">
-							<div class="project-card-inner">
-								<div class="project-card-face project-card-front" style="background-image: url('images/proj_4.jpg');">
-									<span class="project-card-number">05 / 05</span>
-									<div class="project-card-front-content">
-										<span class="project-card-tag">Energy Simulation</span>
-										<h3>Off-Grid Solar EV Charging</h3>
-										<button class="project-card-flip" type="button" aria-label="View Off-Grid Solar EV Charging details">Hover or tap to explore</button>
-									</div>
-								</div>
-								<div class="project-card-face project-card-content">
-									<div class="project-card-back-header">
-										<span class="project-card-tag">The system</span>
-										<button class="project-card-unflip" type="button" aria-label="Close Off-Grid Solar EV Charging details">&times;</button>
-									</div>
-									<h3>Off-Grid Solar EV Charging</h3>
-									<p>A MATLAB/Simulink system integrating photovoltaic generation, MPPT, battery charging, and SOC control.</p>
-									<p class="project-card-stack">MATLAB | Simulink | MPPT | Power Electronics</p>
-									<a href="https://github.com/Omtambe99/Off-Grid-PV-based-EV-Charging-" class="project-card-link" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-								</div>
-							</div>
-						</article>
-					</div>
-
-					<div class="project-rail-controls">
-						<span class="project-rail-status" id="project-rail-status">01 - 05</span>
-						<div class="project-rail-buttons">
-							<button class="project-rail-button" type="button" id="project-previous" aria-label="Previous project"><span class="ion-ios-arrow-back"></span></button>
-							<button class="project-rail-button" type="button" id="project-next" aria-label="Next project"><span class="ion-ios-arrow-forward"></span></button>
-						</div>
-					</div>
-				</div>
-      </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>More projects on<span> GitHub  </span> </h2>
-					<div class="heading"> <h4> I love engineering scalable backend systems, real-time architectures &amp; solving algorithmic challenges </h4>
-					<br>
-					<p><a href="https://github.com/Omtambe99" class="btn btn-primary py-3 px-5" target="_blank" rel="noopener noreferrer">GitHub</a></p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-					<a href="https://www.google.com/maps/place/Prayagraj,+Uttar+Pradesh/" target="_blank" rel="noopener noreferrer" aria-label="Prayagraj, UP on Google Maps">
-          				<span class="icon-map-signs"></span>
-					</a>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Prayagraj, UP, India</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel:+919922651566">+91 99226 51566</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p class="text-center" style="word-break: break-word;"><a href="mailto:tambeom09official@gmail.com">tambeom09official@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1MkbIgoCukuht-tEv_Qv1UAgsaDsVD7gu/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Resume Link</a></p>
-	          </div>
-          </div>
-        </div>
-
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://docs.google.com/forms/d/e/1FAIpQLSczdmYXzs0LfuTI4TPDXQ07zNO_3sFg0jooCQwdX8C3ZhqsDw/viewform?usp=publish-editor" class="btn btn-primary py-3 px-5" target="_blank" rel="noopener noreferrer">Click Here</a> </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://github.com/Omtambe99" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><span class="icon-github"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/om-tambe09/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="icon-linkedin"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/om_tambe99/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
-
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-			  <p>Lots of love and sincere thanks for exploring my journey here—your visit means the world to me!</p>
-			  <div><i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://www.linkedin.com/in/om-tambe09/" target="_blank" rel="noopener noreferrer">Om Tambe</a></div>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-
-	<script>
-		(function () {
-			var projectRail = document.getElementById('project-rail');
-			var previousButton = document.getElementById('project-previous');
-			var nextButton = document.getElementById('project-next');
-			var projectStatus = document.getElementById('project-rail-status');
-
-			if (!projectRail || !previousButton || !nextButton || !projectStatus) {
-				return;
-			}
-
-			var getScrollDistance = function () {
-				var projectCard = projectRail.querySelector('.project-card');
-				var computedStyle = window.getComputedStyle(projectRail);
-				var cardGap = parseFloat(computedStyle.columnGap) || 0;
-				return projectCard ? projectCard.getBoundingClientRect().width + cardGap : projectRail.clientWidth;
-			};
-
-			var updateProjectStatus = function () {
-				var projectCards = projectRail.querySelectorAll('.project-card');
-				var currentProject = Math.round(projectRail.scrollLeft / getScrollDistance()) + 1;
-				currentProject = Math.max(1, Math.min(currentProject, projectCards.length));
-				projectStatus.textContent = String(currentProject).padStart(2, '0') + ' - ' + String(projectCards.length).padStart(2, '0');
-			};
-
-			previousButton.addEventListener('click', function () {
-				projectRail.scrollBy({ left: -getScrollDistance(), behavior: 'smooth' });
-			});
-
-			nextButton.addEventListener('click', function () {
-				projectRail.scrollBy({ left: getScrollDistance(), behavior: 'smooth' });
-			});
-
-			projectRail.addEventListener('scroll', updateProjectStatus, { passive: true });
-			window.addEventListener('resize', updateProjectStatus);
-			updateProjectStatus();
-
-			projectRail.querySelectorAll('.project-card-flip').forEach(function (flipButton) {
-				flipButton.addEventListener('click', function () {
-					var projectCard = flipButton.closest('.project-card');
-					projectCard.classList.add('is-flipped');
-				});
-			});
-
-			projectRail.querySelectorAll('.project-card-unflip').forEach(function (unflipButton) {
-				unflipButton.addEventListener('click', function () {
-					var projectCard = unflipButton.closest('.project-card');
-					projectCard.classList.remove('is-flipped');
-				});
-			});
-		}());
-
-		(function () {
-			var typingAnimationElement = document.getElementById('typing-animation');
-			if (!typingAnimationElement) {
-				return;
-			}
-
-			var typingTexts = [
-				'Software Developer',
-				'Backend Engineer',
-				'AI Engineer',
-				'Codeforces Expert',
-				'Full-Stack Builder'
-			];
-
-			var textIndex = 0;
-			var charIndex = 0;
-			var isDeleting = false;
-
-			function tickTyping() {
-				var currentText = typingTexts[textIndex];
-
-				if (isDeleting) {
-					charIndex--;
-					typingAnimationElement.textContent = currentText.slice(0, charIndex);
-					if (charIndex === 0) {
-						isDeleting = false;
-						textIndex = (textIndex + 1) % typingTexts.length;
-						setTimeout(tickTyping, 350);
-						return;
-					}
-					setTimeout(tickTyping, 55);
-				} else {
-					charIndex++;
-					typingAnimationElement.textContent = currentText.slice(0, charIndex);
-					if (charIndex === currentText.length) {
-						isDeleting = true;
-						setTimeout(tickTyping, 1400);
-						return;
-					}
-					setTimeout(tickTyping, 105);
-				}
-			}
-
-			tickTyping();
-		}());
-	</script>
-    
-  </body>
-</html>
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Om Tambe | Software Engineer · Backend &amp; AI</title>
+<meta name="description" content="Om Tambe, software engineer at IIIT Allahabad. Explore financial research with verified citations, real-time delivery systems and computer vision research.">
+<script>
+  try {
+    if (localStorage.getItem('om-theme') === 'light') document.documentElement.dataset.theme = 'light'
+  } catch {}
+</script>
+<link rel="stylesheet" href="css/icomoon.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<script defer src="js/portfolio.js"></script>
+<link rel="stylesheet" href="css/pip.css">
+<script defer src="js/resume.js"></script>
+<script defer src="js/pip.js"></script>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#home-section" aria-label="Om Tambe home">OT<span>.</span></a>
+<button hidden aria-expanded="false" aria-controls="links">Menu</button>
+<div id="links"><a href="#home-section">Home</a><a href="#about-section">About</a><a href="#skills">Skills</a><a href="#project-section">Projects</a><a href="#resume-section">Experience</a><a href="#contact-section">Contact</a></div>
+<div class="nav-actions">
+<button class="theme-toggle" type="button" hidden aria-label="Dark mode" aria-pressed="false">
+  <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/><path d="M17 3v5m-2.5-2.5h5"/></svg>
+  <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+</button>
+<a class="pill" href="https://drive.google.com/file/d/12qM3Aqxn6541_61Wk7Ao9AvD4dZT5mwn/view?usp=drive_link" target="_blank" rel="noopener">Résumé ↗</a>
+</div>
+</nav></header>
+<main>
+<section id="home-section">
+<div class="intro">
+<h1>Om <br>Tambe<span>.</span></h1>
+<div class="role-line">
+  <h2 aria-label="Software Engineer, AI Engineer, Backend Engineer and Full Stack Developer"><span aria-hidden="true">Software Engineer</span></h2>
+  <button type="button" hidden aria-label="Pause role animation"></button>
+</div>
+<p>I build real-time backends and AI tools, from shared delivery carts to financial research you can trace back to the source.</p>
+<div class="actions"><a class="pill primary" href="#project-section">View projects <b>↓</b></a><a class="pill outline" href="#contact-section">Get in touch <i class="icon-envelope"></i></a></div>
+</div>
+<div class="art">
+  <div class="portrait">
+    <img src="images/bg_1.png" alt="Om Tambe" width="896" height="1152" fetchpriority="high">
+  </div>
+  <button class="serve" hidden aria-label="Play volleyball"><span aria-hidden="true">&#127952;</span> Play volleyball</button>
+</div>
+</section>
+<div class="stats">
+<div><strong>AIR 61</strong>Amazon ML Challenge 2026</div>
+<div><strong>1,100+</strong>Problems solved</div>
+<div><strong>Expert</strong>Codeforces</div>
+<div><strong>Top 5</strong>Hero Campus Challenge</div>
+</div>
+<section id="about-section">
+<div class="label">01 / Background</div>
+<div class="bio"><div><h2>About me<span>.</span></h2>
+<p>I’m Om, an Electronics and Communication Engineering student at IIIT Allahabad. I like working on problems where a small engineering decision changes the experience for someone else. Can a group of neighbours share one delivery? Can a reader verify a claim without searching through an entire annual report?</p>
+<p>Outside my projects, I mentor competitive programmers and captain the institute volleyball team. I speak English, Hindi and Marathi.</p></div>
+<img loading="lazy" src="images/about-me.png" alt="Om Tambe in a white shirt"></div>
+<h3 id="skills">Technical skills</h3>
+<div class="skills">
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Languages</h4>
+    <ul><li>C++</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>C</li><li>SQL</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 9h18M6 6.5h.1m2.5 0h.1M7 12l3 2.5L7 17m6 0h4"/></svg>Backend &amp; web</h4>
+    <ul><li>FastAPI</li><li>Node.js</li><li>Express</li><li>Socket.IO</li><li>SQLAlchemy</li><li>Pydantic</li><li>React</li><li>Next.js</li><li>Redux Toolkit</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-5 16-5 16 0S4 11 4 6v12c0 5 16 5 16 0V6M4 12c0 5 16 5 16 0"/></svg>Databases</h4>
+    <ul><li>PostgreSQL</li><li>MongoDB</li><li>MySQL</li><li>Redis</li><li>pgvector</li><li>Full-text search</li><li>Caching</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3q0 9 8 9-8 0-8 9 0-9-8-9 8 0 8-9Zm9 0v5m-2.5-2.5h5M19 17v4m-2-2h4"/></svg>AI &amp; ML</h4>
+    <ul><li>PyTorch</li><li>OpenCV</li><li>ONNX Runtime</li><li>Gemini</li><li>ReAct agents</li><li>RAG</li><li>Embeddings</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13.5 1A4.5 4.5 0 0 1 18 19ZM12 16v-6m-3 3 3-3 3 3"/></svg>Cloud &amp; tools</h4>
+    <ul><li>Docker</li><li>AWS EC2</li><li>AWS S3</li><li>Firebase</li><li>Git</li><li>Linux</li><li>WebAssembly</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v6l-6 10q-1 2 2 2h12q3 0 2-2L14 9V3M7 14h10"/></svg>Testing &amp; monitoring</h4>
+    <ul><li>pytest</li><li>mypy</li><li>Postman</li><li>Sentry</li><li>Langfuse</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zm12 0h6v5h-6zM12 8v4m-6 4v-4h12v4"/></svg>System design</h4>
+    <ul><li>REST APIs</li><li>WebSockets</li><li>Concurrency</li><li>JWT authentication</li><li><abbr title="Role-based access control">RBAC</abbr></li><li>Object-oriented design</li></ul>
+  </article>
+  <article>
+    <h4><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9q2-1 4 0m6 0q2-1 4 0"/></svg>Coursework</h4>
+    <ul><li>Data structures and algorithms</li><li>Object-oriented programming</li><li>Operating systems</li><li>DBMS</li><li>Computer networks</li><li>System design</li></ul>
+  </article>
+</div>
+</section>
+<section id="project-section">
+<div class="label">02 / Work</div>
+<h2>Selected projects<span>.</span></h2>
+<div class="filters" role="group" aria-label="Filter projects" hidden></div>
+<details data-group="ai backend">
+  <summary><span class="num">01</span><span><strong>Financial Research Agent</strong>Answers questions about 90+ SEC filings with citations you can check.</span><small>FastAPI · pgvector · Redis</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>A Python ReAct agent searches filings from 11 companies. It runs keyword and vector searches in parallel, merges their rankings and checks each citation against the original passage. The ingestion pipeline indexed 6,000+ passages and skips completed filings on retries.</p><a href="https://github.com/Omtambe99/finance-agent">Source code ↗</a></div>
+</details>
+<details data-group="backend web">
+  <summary><span class="num">02</span><span><strong>Zatpat Food</strong>Groups orders within 300 metres into one multi-stop delivery.</span><small>Node.js · Socket.IO · MongoDB</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>Friends share a live cart. Checkout splits purchases by shop, verifies Razorpay payments and matches riders using geospatial queries. In simulations, batching cut delivery costs per order by up to 80%. Role checks and HttpOnly tokens protect 45+ endpoints across customer, merchant and rider portals.</p><a href="https://github.com/Omtambe99/Zatpat_food_delivery">Source code ↗</a> <a href="https://zatpat-food-delivery.vercel.app/">Live demo ↗</a></div>
+</details>
+<details data-group="ai">
+  <summary><span class="num">03</span><span><strong>Facial Expression Recognition</strong>Runs in the browser at about 12 FPS on CPU. Paper under review.</span><small>PyTorch · ONNX · WebAssembly</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>Exporting the model to ONNX Runtime cut median CPU inference time from 31.8 to 17.2 ms per face while retaining 91.07% accuracy on RAF-DB. The Python service handles up to 60 faces in a group photo. A four-model ensemble reached 91.98% on RAF-DB and 71.72% on FER2013.</p><a href="https://github.com/Omtambe99/Sentiment_Analysis">Source code ↗</a> <a href="https://hridye5h.github.io/Sentiment_Analysis/">Live demo ↗</a></div>
+</details>
+<details data-group="web backend">
+  <summary><span class="num">04</span><span><strong>Lawyer Up</strong>Legal software in development. The first release checks API health.</span><small>React · TypeScript · FastAPI</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>The dashboard separates two questions. Is the API responding? Is its configuration ready to serve requests? Each check can be repeated from the browser, and request IDs help trace failures.</p><a href="https://github.com/Omtambe99/Lawyer_Up">Source code ↗</a></div>
+</details>
+<details data-group="ai web">
+  <summary><span class="num">05</span><span><strong>Interview Buddy</strong>Turns interview preparation material into downloadable PDFs.</span><small>Express · Gemini · Zod</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>Zod validates generated JSON before Puppeteer renders the document. HttpOnly JWT cookies and a MongoDB token blocklist allow immediate session revocation.</p><a href="https://github.com/Omtambe99/Interview_Buddy">Source code ↗</a></div>
+</details>
+<details data-group="web">
+  <summary><span class="num">06</span><span><strong>IIITA SmartDesk</strong>Brings academic and student administration into one campus portal.</span><small>React · Node.js · MongoDB</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>A shared web interface connects students and faculty to academic workflows through an Express API.</p><a href="https://github.com/Omtambe99/IIITA_SmartDesk">Source code ↗</a></div>
+</details>
+<details data-group="simulation">
+  <summary><span class="num">07</span><span><strong>Off-Grid Solar EV Charging</strong>Simulates charging an electric vehicle from solar panels.</span><small>MATLAB · Simulink</small><span class="plus" aria-hidden="true"></span></summary>
+  <div class="detail"><p>The model combines photovoltaic generation, maximum power point tracking, battery charging and state-of-charge control.</p><a href="https://github.com/Omtambe99/Off-Grid-PV-based-EV-Charging-">Source code ↗</a></div>
+</details>
+<a class="more" href="https://github.com/Omtambe99">All repositories on GitHub ↗</a>
+</section>
+<section id="resume-section">
+<div class="label">03 / Résumé</div>
+<h2>Experience<span>.</span></h2>
+<dl>
+<dt>Nov 2024 – Jan 2025</dt><dd><strong>Open source contributor · OpenCode, IIIT Allahabad</strong>Fixed N+1 queries with eager loading, reducing endpoint latency by 40%. Added offset pagination to cut JSON payloads by up to 85%.</dd>
+<dt>Mentorship</dt><dd><strong>Executive member · GeekHaven CC Wing</strong>Ran coding bootcamps and mentored juniors in data structures, algorithms and competitive programming.</dd>
+<dt>Leadership</dt><dd><strong>Volleyball captain · IIIT Allahabad</strong>Led a 12-player squad at Inter-IIIT, Udghosh (IIT Kanpur) and Spardha (IIT BHU).</dd>
+</dl>
+<div class="contests" role="region" aria-labelledby="contest-heading" id="competitive-programming">
+  <h3 id="contest-heading">Competitive programming</h3>
+  <div class="contest-head">
+    <p><b>1,100+</b> problems solved across three platforms</p>
+    <div class="contest-controls" hidden>
+      <span class="drag-tip">Drag to cycle</span>
+      <button type="button" aria-label="Previous coding profile">&#8592;</button>
+      <button type="button" aria-label="Next coding profile">&#8594;</button>
+    </div>
+  </div>
+  <div class="contest-deck">
+    <article class="contest-card" data-platform="Codeforces">
+      <h4><svg viewBox="0 0 25 25" aria-hidden="true"><rect x="2" y="11" width="5" height="11" fill="#ffce32"/><rect x="10" y="3" width="5" height="19" fill="#50a6eb"/><rect x="18" y="8" width="5" height="14" fill="#ff7565"/></svg>Codeforces</h4>
+      <div class="contest-value"><strong>Expert</strong>Contest rank</div>
+      <a href="https://codeforces.com/profile/BlackDevil326" target="_blank" rel="noopener" aria-label="Open Codeforces profile for BlackDevil326">@BlackDevil326<span aria-hidden="true">&#8599;</span></a>
+    </article>
+    <article class="contest-card" data-platform="CodeChef">
+      <h4><svg viewBox="0 0 25 25" aria-hidden="true"><path d="M6 15C0 15 0 6 6 6Q12-2 18 6C24 6 24 15 18 15V22H6ZM6 18H18M10 15V11M14 15V11"/></svg>CodeChef</h4>
+      <div class="contest-value"><strong>1849</strong>Rating</div>
+      <a href="https://www.codechef.com/users/spen_sa" target="_blank" rel="noopener" aria-label="Open CodeChef profile for spen_sa">@spen_sa<span aria-hidden="true">&#8599;</span></a>
+    </article>
+    <article class="contest-card" data-platform="LeetCode">
+      <h4><svg viewBox="0 0 25 25" aria-hidden="true"><path d="M15 2L4 13Q2 15 5 18L8 21Q11 24 15 21L18 18M9 8Q13 4 18 9M11 14H22" stroke-width="3"/></svg>LeetCode</h4>
+      <div class="contest-value"><strong>1773</strong>Rating</div>
+      <a href="https://leetcode.com/u/omtambe09/" target="_blank" rel="noopener" aria-label="Open LeetCode profile for omtambe09">@omtambe09<span aria-hidden="true">&#8599;</span></a>
+    </article>
+  </div>
+  <div class="contest-note"><span aria-hidden="true">&#9733;</span> Best global ranks on CodeChef <b>#177</b> <b>#226</b></div>
+  <span class="contest-status" role="status"></span>
+</div>
+<div id="achievements" role="region" aria-labelledby="achievements-heading">
+  <div class="award-index">
+    <h3 id="achievements-heading">Achievements</h3>
+    <ol aria-label="Jump to an achievement">
+      <li><a href="#amazon-ml"><b>Amazon ML Challenge</b><span>AIR 61 &middot; 2026</span></a></li>
+      <li><a href="#hackon"><b>HackOn with Amazon</b><span>Top 25 &middot; Edition 6.0</span></a></li>
+      <li><a href="#hero-campus"><b>Hero Campus Challenge</b><span>Top 5 &middot; Season 10</span></a></li>
+      <li><a href="#flipkart-grid"><b>Flipkart GRiD 8.0</b><span>Semifinalist &middot; Sep 2026</span></a></li>
+      <li><a href="#ml-summer-school"><b>Amazon ML Summer School</b><span>Selected &middot; 2025 &amp; 2026</span></a></li>
+      <li><a href="#jee-main"><b>JEE Main</b><span>Top 0.6% &middot; 2023</span></a></li>
+    </ol>
+  </div>
+  <div class="award-list">
+    <article id="amazon-ml" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>2026</span><span aria-hidden="true">01 / 06</span></div>
+      <h4>Amazon ML Challenge</h4>
+      <div class="result">AIR 61</div>
+      <div class="record-info">Ranked 61st in India among 80,000+ participants.</div>
+    </article>
+    <article id="hackon" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>Edition 6.0</span><span aria-hidden="true">02 / 06</span></div>
+      <h4>HackOn with Amazon</h4>
+      <div class="result">Top 25</div>
+      <div class="record-info">Among the 25 fastest coders in a field of 70,000+ participants.</div>
+    </article>
+    <article id="hero-campus" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>Season 10</span><span aria-hidden="true">03 / 06</span></div>
+      <h4>Hero Campus Challenge</h4>
+      <div class="result">Top 5</div>
+      <div class="record-info">National finalist. Used damage segmentation and Monte Carlo dropout to estimate insurance claims and flag uncertain predictions.</div>
+    </article>
+    <article id="flipkart-grid" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>Sep 2026</span><span aria-hidden="true">04 / 06</span></div>
+      <h4>Flipkart GRiD 8.0</h4>
+      <div class="result">Semifinalist</div>
+      <div class="record-info"><a href="https://drive.google.com/file/d/1GKfEIkl1f4VUY1JsO6SVYo43UVfillKR/view?usp=sharing">View certificate ↗</a></div>
+    </article>
+    <article id="ml-summer-school" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>2025 &amp; 2026</span><span aria-hidden="true">05 / 06</span></div>
+      <h4>Amazon ML Summer School</h4>
+      <div class="result">Selected</div>
+      <div class="record-info">Selected for the machine learning summer school two years in a row.</div>
+    </article>
+    <article id="jee-main" tabindex="-1">
+      <div class="award-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 6 5 6m11-6h4q0 6-5 6M12 15v5m-5 1h10"/></svg><span>2023</span><span aria-hidden="true">06 / 06</span></div>
+      <h4>JEE Main</h4>
+      <div class="result">Top 0.6%</div>
+      <div class="record-info">Placed in the top 0.6% of more than 1.5 million candidates.</div>
+    </article>
+  </div>
+</div>
+<div class="contests records" role="region" aria-labelledby="education-heading" id="education">
+  <div class="contest-head">
+    <h3 id="education-heading">Education</h3>
+    <div class="contest-controls" hidden>
+      <span class="drag-tip"></span>
+      <button type="button" aria-label="Previous school">&#8592;</button>
+      <button type="button" aria-label="Next school">&#8594;</button>
+    </div>
+  </div>
+  <div class="contest-deck">
+    <article class="contest-card tone-0">
+      <div class="record-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9l11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>Aug 2023 &ndash; May 2027</div>
+      <h4>IIIT Allahabad</h4>
+      <div class="result">8.0 <small>/ 10</small><span>CGPA</span></div>
+      <div class="record-info">B.Tech in Electronics and Communication Engineering</div>
+    </article>
+    <article class="contest-card tone-1">
+      <div class="record-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9l11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>2021 &ndash; 2022</div>
+      <h4>Atma Malik International School</h4>
+      <div class="result">85.4%<span>Class XII</span></div>
+      <div class="record-info">Higher Secondary</div>
+    </article>
+    <article class="contest-card tone-2">
+      <div class="record-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9l11-6 11 6-11 6zM5 12v5q7 6 14 0v-5m3-2v7"/></svg>2019 &ndash; 2020</div>
+      <h4>Sanjivani Academy</h4>
+      <div class="result">89.6%<span>Class X</span></div>
+      <div class="record-info">Secondary</div>
+    </article>
+  </div>
+  <span class="contest-status" role="status"></span>
+</div>
+</section>
+</main>
+<footer id="contact-section"><div>
+<div class="label">04 / Contact</div>
+<h2>Get in touch<span>.</span></h2>
+<a class="mail" href="mailto:tambeom09official@gmail.com">tambeom09official@gmail.com ↗</a>
+<p><a href="tel:+919922651566">+91 99226 51566</a></p>
+<div class="profiles"><a href="https://github.com/Omtambe99">GitHub ↗</a><a href="https://www.linkedin.com/in/om-tambe09/">LinkedIn ↗</a><a href="https://www.instagram.com/om_tambe99/">Instagram ↗</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSczdmYXzs0LfuTI4TPDXQ07zNO_3sFg0jooCQwdX8C3ZhqsDw/viewform?usp=publish-editor">Ask a question ↗</a><a href="https://drive.google.com/file/d/12qM3Aqxn6541_61Wk7Ao9AvD4dZT5mwn/view?usp=drive_link">Résumé ↗</a></div>
+<div class="end">Thanks for visiting! &nbsp; © Om Tambe <a href="#home-section">Back to top ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="game-title">
+<form method="dialog"><button aria-label="Close game">Close &#215;</button></form>
+<h3 id="game-title">Sunset Rally</h3>
+<p id="rules">Tap or press Space as the ball falls. Hit the mint zone for 3 points.</p>
+<div class="score" aria-live="polite"><span>Score <b>0</b></span><span>Rally <b>0</b></span><span>Best <b>0</b></span></div>
+<button class="court" aria-label="Hit volleyball" aria-describedby="rules" autofocus>
+  <svg class="beach" viewBox="0 0 440 320" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#332561"/><stop offset=".45" stop-color="#db708a"/><stop offset=".7" stop-color="#ffb766"/></linearGradient>
+      <pattern id="mesh" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M11 0H0V11" stroke="#281935" fill="none"/></pattern>
+      <g id="palm" fill="#251c43">
+        <path d="M0 254Q45 180 32 116Q60 170 15 258Z"/>
+        <path d="M32 119Q-3 71 -35 122Q-4 102 32 119Q-6 112 0 161Q12 133 32 119Q80 110 86 158Q65 129 32 119Q63 70 105 115Q64 100 32 119Q35 80 9 64Q50 67 32 119"/>
+      </g>
+    </defs>
+    <path fill="url(#dusk)" d="M0 0H440V320H0Z"/>
+    <g fill="#fff7cd"><circle cx="50" cy="36" r="2"/><circle cx="176" cy="51" r="1.5"/><circle cx="378" cy="82" r="2"/><circle cx="317" cy="29" r="1.6"/><path d="M111 59l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></g>
+    <circle cx="307" cy="185" r="46" fill="#ffe592"/>
+    <path fill="#655096" d="M0 204H440V260H0Z"/>
+    <path stroke="#ffbf96" stroke-width="3" d="M259 207h96m-79 6h61m-48 6h38m-63 8h62m-33 8h19"/>
+    <use href="#palm"/><use href="#palm" transform="translate(440 46) scale(-.8 .8)"/>
+    <path fill="#ffb478" d="M0 245Q230 234 440 245V320H0Z"/>
+    <path fill="none" stroke="#fff4ce" stroke-width="3" d="M90 244L5 320M350 244L435 320M40 288H400"/>
+    <path fill="url(#mesh)" d="M74 175H366V218H74Z"/>
+    <path stroke="#262041" stroke-width="6" d="M74 168V252M366 168V252"/>
+    <path stroke="#fff4ce" stroke-width="5" d="M74 175H366"/>
+  </svg>
+  <span class="hit-zone" aria-hidden="true">+3</span>
+  <svg class="volleyball" viewBox="0 0 50 50" aria-hidden="true">
+    <circle cx="25" cy="25" r="23" fill="#fffdf4" stroke="#18142c" stroke-width="3"/>
+    <g stroke="#18142c" stroke-width="1.8" stroke-linejoin="round">
+      <path id="panel" d="M25 25Q13 17 17 4Q25 1 33 4Q23 11 25 25Z" fill="#ffd442"/>
+      <use href="#panel" transform="rotate(120 25 25)" fill="#83dcff"/><use href="#panel" transform="rotate(240 25 25)"/>
+      <path d="M25 25Q36 21 45 13M25 25Q22 38 27 48M25 25Q13 24 4 34" fill="none"/>
+    </g>
+  </svg>
+</button>
+<p class="hint" role="status">Tap to serve</p>
+</dialog>
+<aside id="pip" aria-label="AI assistant" hidden>
+  <button class="pip-launch" type="button" aria-controls="pip-chat" aria-expanded="false" aria-label="Ask Pip anything">
+    <svg class="pip-fox" viewBox="0 0 112 110" aria-hidden="true" fill="#ff9346" stroke="#19161b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <g class="pip-tail">
+        <path d="M58 88Q81 86 85 64Q89 45 103 43Q98 52 106 68Q114 96 80 100Q66 101 58 88Z"/>
+        <path fill="#fff6dc" d="M85 64Q89 45 103 43Q98 52 106 68L96 63L95 70Z"/>
+      </g>
+      <path d="M36 61Q19 77 26 97H78Q85 78 66 61Z"/>
+      <path d="M35 96Q39 64 51 68Q65 68 67 96" fill="#fff6dc"/>
+      <g class="pip-head">
+        <path d="M15 44Q8 22 16 6Q30 10 40 24Q51 20 63 24Q74 10 88 6Q95 24 88 44L97 58Q80 79 51 79Q23 79 6 58Z"/>
+        <path d="M21 34L19 17L32 28M71 28L84 17L81 34" fill="#82444a" stroke-width="2"/>
+        <path d="M8 58Q30 46 51 66Q71 46 95 58Q78 78 51 78Q24 78 8 58Z" fill="#fff6dc" stroke="none"/>
+        <g class="pip-eyes" fill="#19161b"><ellipse cx="34" cy="47" rx="3.2" ry="5"/><ellipse cx="68" cy="47" rx="3.2" ry="5"/></g>
+        <path d="M47 59Q51 57 55 59L51 63Z" fill="#19161b"/>
+        <path d="M43 65Q47 69 51 64Q55 69 59 65" fill="none" stroke-width="2"/>
+        <path d="M23 55h5m46 0h5" stroke="#fe8982" stroke-width="5"/>
+        <path d="M44 26l7-6 2 6 8-3" fill="#ff9346" stroke-width="2"/>
+      </g>
+      <path d="M22 98q0-15 15-8l3 8Zm40 0 3-8q15-7 15 8Z" fill="#fff6dc"/>
+    </svg>
+    <span>Ask Pip</span>
+  </button>
+  <div id="pip-chat" role="dialog" aria-labelledby="pip-title" hidden>
+    <div class="pip-top"><div><b id="pip-title">Pip</b><span>AI assistant</span></div>
+      <button type="button" class="pip-clear" aria-label="Clear conversation">Reset</button>
+      <button type="button" class="pip-close" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="pip-feed" role="log" aria-label="Conversation" aria-live="polite"></div>
+    <form class="pip-form">
+      <input aria-label="Your question" placeholder="Ask anything…" required maxlength="350" autocomplete="off">
+      <button aria-label="Send question" type="submit">&#8593;</button>
+    </form>
+    <div class="pip-note">Questions may go to Google Gemini. Avoid private details.</div>
+  </div>
+</aside>
+</body></html>

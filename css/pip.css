@@ -1,0 +1,55 @@
+#pip{position:fixed;z-index:9;right:clamp(14px,2vw,32px);bottom:max(20px,env(safe-area-inset-bottom));font-size:15px;line-height:1.45;--bubble:#fff;--highlight:#19161b}
+.pip-launch{display:grid;justify-items:center;border:none;background:transparent;padding:0;color:#19161b}
+.pip-fox{width:84px;overflow:visible;transform-origin:50% 90%;filter:drop-shadow(1px 2px 0 #19161b)}
+.pip-launch span{background:var(--yellow);border:2px solid #19161b;border-radius:24px;padding:4px 15px;box-shadow:2px 3px #19161b;font-size:14px;font-weight:800;margin-top:-11px;z-index:1}
+.pip-launch:hover span{background:var(--mint)}
+.pip-head{transform-origin:52px 70px}
+.pip-tail{transform-origin:71px 91px}
+.pip-eyes{transform-origin:51px 47px}
+@media(prefers-reduced-motion:no-preference){
+  .pip-fox{animation:pip-bob 3.3s ease-in-out infinite}
+  .pip-head{animation:pip-tilt 6s ease-in-out infinite}
+  .pip-tail{animation:pip-wag 1.4s ease-in-out infinite alternate}
+  .pip-eyes{animation:pip-blink 4s infinite}
+  .pip-launch:hover .pip-tail{animation-duration:.3s}
+  .pip-launch:hover .pip-head{rotate:-9deg;transition:rotate .3s}
+  #pip-chat{animation:enter .26s ease-out}
+}
+@keyframes pip-bob{50%{transform:translateY(-5px) rotate(2deg)}}
+@keyframes pip-tilt{0%,35%,75%,100%{transform:rotate(0)}50%,62%{transform:rotate(9deg)}}
+@keyframes pip-wag{from{transform:rotate(-13deg)}to{transform:rotate(9deg)}}
+@keyframes pip-blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.06)}}
+#pip-chat{display:flex;flex-direction:column;width:min(370px,calc(100vw - 32px));height:min(490px,calc(100dvh - 46px));border:var(--edge);border-radius:20px;overflow:hidden;background:var(--paper);box-shadow:5px 5px var(--ink),0 15px 50px #0002}
+.pip-top,.pip-form{display:flex;gap:10px;align-items:center;padding:13px 15px}
+.pip-top{background:var(--yellow);border-bottom:var(--edge);color:#19161b}
+.pip-top div{flex:1}
+.pip-top b{display:block;font-size:22px;line-height:1.05}
+.pip-top span,.pip-clear{font-size:13px}
+.pip-top button{background:transparent;border:none;padding:4px;font-weight:700}
+.pip-close{font-size:26px;line-height:1}
+.pip-feed{flex:1;position:relative;overflow:auto;overscroll-behavior:contain;padding:16px}
+.pip-reply,.pip-question{padding:11px 13px;white-space:pre-line;overflow-wrap:anywhere;border:var(--edge);background:var(--bubble);border-radius:14px 14px 14px 3px;margin:0 0 16px;max-width:96%;width:fit-content}
+.pip-question{margin-left:auto;background:#d6cbff;color:#19161b;border-radius:14px 14px 3px}
+.pip-options{display:flex;flex-wrap:wrap;gap:9px}
+.pip-options button,.pip-form button{background:var(--mint);border:var(--edge);border-radius:18px;font-size:14px;color:#19161b;padding:6px 11px;text-align:left;box-shadow:2px 2px #19161b;font-weight:600}
+.pip-options button:hover,.pip-form button:hover{background:var(--yellow)}
+.pip-mode{display:block;font:bold 12px/1.3 Consolas,monospace;color:var(--highlight);margin-bottom:7px}
+.pip-reply a{display:block;margin-top:9px;text-decoration:underline;font-weight:600;font-size:13px}
+.pip-form{border-top:var(--edge);background:var(--bubble);padding-bottom:6px}
+.pip-form input{background:transparent;color:inherit;min-width:0;flex:1;font:inherit;font-size:16px;padding:6px;border:0}
+.pip-form button{font-size:20px;line-height:1.2;background:var(--yellow)}
+.pip-form button:disabled{opacity:.5}
+.pip-note{background:var(--bubble);padding:5px 16px 12px;font-size:11px}
+[data-theme=dark] #pip{--bubble:#2d2c42;--highlight:var(--yellow)}
+[data-theme=dark] #pip-chat,[data-theme=dark] .pip-reply{border-color:#79778a}
+footer .end{padding-right:80px}
+@media(max-width:850px){
+  .pip-fox{width:60px}
+  .pip-launch span{font-size:12px;margin-top:-8px;padding:3px 9px}
+}
+@media(max-height:420px){
+  .pip-top{padding:6px 12px}
+  .pip-top span,.pip-note{font-size:11px}
+  .pip-note{padding:2px 10px 5px}
+  .pip-form{padding:5px 10px}
+}
